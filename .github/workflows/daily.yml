@@ -2,9 +2,9 @@ name: Daily Parable Explainer Short
 
 on:
   schedule:
-    # Har ghante chalta hai, lekin "decide" job sirf chand second mein faisla karti hai.
-    # Roz ek baar, ek random ghante + random minute par asli kaam hota hai.
-    - cron: "7 * * * *"
+    # Roz sirf EK run (09:17 UTC). Video banti hai, aur YouTube par "scheduled publish" ke taur par
+    # US ke active ghanton (PUBLISH_WINDOW_UTC) mein ek random waqt par khud live hoti hai.
+    - cron: "17 9 * * *"
   workflow_dispatch:
     inputs:
       upload:
@@ -20,57 +20,12 @@ concurrency:                 # do runs ek saath na chalein (history.json push co
   cancel-in-progress: false
 
 env:
-  MAX_DELAY_MIN: "50"          # chune hue ghante ke andar random minute (0..50) tak intezar
   DO_UPLOAD: ${{ (github.event_name == 'workflow_dispatch' && inputs.upload == false) && 'false' || 'true' }}
 
 jobs:
-  decide:
-    runs-on: ubuntu-latest
-    timeout-minutes: 2
-    outputs:
-      go: ${{ steps.pick.outputs.go }}
-    steps:
-      - uses: actions/checkout@v4      # history.json padhne ke liye (aaj upload ho chuki ya nahi)
-
-      - name: Aaj is ghante chalna hai ya nahi?
-        id: pick
-        run: |
-          # Manual run: hamesha chalao
-          if [ "${{ github.event_name }}" != "schedule" ]; then
-            echo "Manual run -> go"
-            echo "go=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-
-          DAYS=$(( $(date -u +%s) / 86400 ))
-          HOUR=$(( 10#$(date -u +%H) ))
-          TODAY=$(date -u +%F)
-
-          # Aaj pehle hi upload ho chuki? (history.json sirf kamyab upload ke baad commit hoti hai)
-          LAST=$(jq -r 'map(.date) | max // ""' history.json 2>/dev/null || echo "")
-          if [ "$LAST" = "$TODAY" ]; then
-            echo "Aaj ($TODAY) ki video ho chuki -> skip"
-            echo "go=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-
-          # Is din ka random ghanta 0..19 UTC (din se seed, to har ghante wahi jawab aata hai)
-          HASH=$(echo "shorts-$DAYS" | md5sum | cut -c1-8)
-          TARGET=$(( 16#$HASH % 20 ))
-          echo "Aaj ka random ghanta: $TARGET:xx UTC | abhi: $HOUR UTC"
-
-          # Target ghante par chalao; cron late/miss ho ya run fail ho to agle 2 ghante tak dobara koshish
-          if [ "$HOUR" -ge "$TARGET" ] && [ "$HOUR" -le $(( TARGET + 2 )) ]; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "go=false" >> "$GITHUB_OUTPUT"
-          fi
-
   build-and-upload:
-    needs: decide
-    if: needs.decide.outputs.go == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 130          # random intezar (<=50 min) + render (<=45 min)
+    timeout-minutes: 80           # render (<=45 min) + upload
     steps:
       - uses: actions/checkout@v4
 
@@ -85,13 +40,6 @@ jobs:
           if [ "$DO_UPLOAD" = "true" ]; then
             [ -n "$YT_ID" ] && [ -n "$YT_SECRET" ] && [ -n "$YT_REFRESH" ] || { echo "::error::YouTube secret(s) missing"; exit 1; }
           fi
-
-      - name: Random minute tak intezar (sirf scheduled run)
-        if: github.event_name == 'schedule'
-        run: |
-          DELAY=$(( RANDOM % (MAX_DELAY_MIN + 1) ))
-          echo "Is ghante ke andar $DELAY minute ruk kar shuru karenge"
-          sleep $(( DELAY * 60 ))
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -148,6 +96,9 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          # schedule run -> US prime time mein random waqt par publish; manual run -> foran public
+          SCHEDULE_PUBLISH: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
+          PUBLISH_WINDOW_UTC: "17:00-02:00"    # 12pm-9pm ET / 9am-6pm PT (agle din 02:00 UTC tak)
         run: python main.py
 
       - name: Keep video as artifact (manual runs only)
