@@ -1,6 +1,8 @@
 """output.mp4 ko YouTube Short ki tarah upload karta hai (GitHub secrets se refresh token)."""
+import datetime as dt
 import json
 import os
+import random
 import re
 import subprocess
 import sys
@@ -27,6 +29,22 @@ def get_youtube_client():
     return build("youtube", "v3", credentials=creds)
 
 
+def pick_publish_time():
+    """US ke active ghanton (PUBLISH_WINDOW_UTC, default 17:00-02:00 UTC) mein ek random waqt chuno. -> aware datetime (UTC)"""
+    win = os.environ.get("PUBLISH_WINDOW_UTC", "17:00-02:00")
+    (h1, m1), (h2, m2) = [tuple(int(x) for x in part.split(":")) for part in win.split("-")]
+    now = dt.datetime.now(dt.timezone.utc)
+    start = now.replace(hour=h1, minute=m1, second=0, microsecond=0)
+    end = now.replace(hour=h2, minute=m2, second=0, microsecond=0)
+    if end <= start:
+        end += dt.timedelta(days=1)
+    earliest = now + dt.timedelta(minutes=15)            # YouTube ko future ka waqt chahiye
+    start = max(start, earliest)
+    if end <= start:                                       # window nikal chuki (bahut late run) -> jaldi hi publish
+        return earliest + dt.timedelta(minutes=random.randint(0, 20))
+    return start + dt.timedelta(seconds=random.randint(0, int((end - start).total_seconds())))
+
+
 def upload_video(youtube, video_path, title, description, tags):
     # UPLOAD_PRIVACY=private/unlisted se bina public kiye test kar sakte ho
     privacy = os.environ.get("UPLOAD_PRIVACY", "public").lower()
@@ -34,6 +52,12 @@ def upload_video(youtube, video_path, title, description, tags):
         "snippet": {"title": title[:100], "description": description[:4900], "tags": tags, "categoryId": "24"},
         "status": {"privacyStatus": privacy if privacy in ("public", "unlisted", "private") else "public", "selfDeclaredMadeForKids": False},
     }
+    if os.environ.get("SCHEDULE_PUBLISH", "false").lower() == "true" and body["status"]["privacyStatus"] == "public":
+        when = pick_publish_time()
+        body["status"]["privacyStatus"] = "private"        # scheduled publish ke liye private + publishAt chahiye
+        body["status"]["publishAt"] = when.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        print(f"Scheduled publish: {when:%Y-%m-%d %H:%M} UTC ({when.astimezone(dt.timezone(dt.timedelta(hours=-5))):%H:%M} ET)")
+        summary([f"### Scheduled", f"- Live hogi: {when:%Y-%m-%d %H:%M} UTC"])
     media = MediaFileUpload(video_path, mimetype="video/mp4", chunksize=16 * 1024 * 1024, resumable=True)
     req = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
     print(f"Uploading: {title}")
@@ -163,7 +187,7 @@ def main():
             os.environ["UPLOAD_PRIVACY"] = "private"                 # review ke liye private upload
             print("Gate fail -> video PRIVATE upload hogi (khud dekh kar public karein)")
         else:
-            sys.exit("ERROR: quality gate fail: " + "; ".join(why) + " - upload nahi hui (agle ghante dobara koshish hogi)")
+            sys.exit("ERROR: quality gate fail: " + "; ".join(why) + " - upload nahi hui")
     youtube = get_youtube_client()
     refresh_stats(youtube)
     title = d.get("title", "The Real Story #Shorts")
