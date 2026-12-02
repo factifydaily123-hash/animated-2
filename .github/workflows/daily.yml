@@ -118,7 +118,7 @@ jobs:
           MUSIC_MODE: synth
           KOKORO_VOICE: am_michael       # narrator ki awaaz
           EDGE_VOICE: en-US-GuyNeural    # Kokoro fail ho to backup awaaz
-          VOICE_SPEED: "1.0"
+          VOICE_SPEED: "1.12"        # energetic narrator (voice.py _energize bhi lagta hai)
           HF_HUB_DISABLE_TELEMETRY: "1"
         run: |
           fc-cache -f
