@@ -1,16 +1,23 @@
-name: Daily Parable Explainer Short
+name: Daily Suspense Story Short
 
 on:
   schedule:
-    # Roz sirf EK run (09:17 UTC). Video banti hai, aur YouTube par "scheduled publish" ke taur par
-    # US ke active ghanton (PUBLISH_WINDOW_UTC) mein ek random waqt par khud live hoti hai.
+    # RUN KA FIXED WAQT: roz 09:17 UTC par video banti hai (render + upload mein ~1 ghanta).
+    # POST KA WAQT: upload ke saath YouTube "scheduled publish" lagta hai - main.py roz POST_SLOTS_UTC ke 3-6 slots mein se EK slot chunta hai
+    # aur us ghante ke andar minute + second random rakhta hai. Isliye run ka waqt aur post ka waqt alag hain.
     - cron: "17 9 * * *"
+    # BACKUP: GitHub kabhi cron skip kar deta hai. Agar aaj ki video upload ho chuki hai to ye run khud skip ho jata hai.
+    - cron: "47 11 * * *"
   workflow_dispatch:
     inputs:
       upload:
         description: "YouTube par upload karna hai? Band karo to sirf test hoga (video artifact mein milegi)"
         type: boolean
         default: true
+      publish_now:
+        description: "Manual run ko foran public karna hai? (band = schedule wale random slot par live hogi)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,10 +27,37 @@ concurrency:                 # do runs ek saath na chalein (history.json push co
   cancel-in-progress: false
 
 env:
+  STORY_STYLE: suspense          # suspense = "You come home and..." story + HUD board; purana explainer chahiye to: parable
   DO_UPLOAD: ${{ (github.event_name == 'workflow_dispatch' && inputs.upload == false) && 'false' || 'true' }}
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.chk.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: chk
+        name: Aaj ki video pehle se upload to nahi?
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os
+          skip = False
+          if os.environ.get("GITHUB_EVENT_NAME") == "schedule":          # manual run kabhi skip nahi hota
+              today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+              try:
+                  hist = json.load(open("history.json", encoding="utf-8"))
+              except Exception:
+                  hist = []
+              skip = any(h.get("date") == today and h.get("video_id") for h in hist)
+          print("skip =", skip)
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"skip={'true' if skip else 'false'}\n")
+          PY
+
   build-and-upload:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 80           # render (<=45 min) + upload
     steps:
@@ -61,7 +95,7 @@ jobs:
           path: ~/.cache/huggingface
           key: hf-kokoro-82m-v1
 
-      - name: Generate parable explainer scene JSON (Gemini)
+      - name: Generate suspense story scene JSON (Gemini)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python story_gen.py
@@ -75,14 +109,14 @@ jobs:
           print("TITLE:", d.get("title"))
           print("FACT :", d.get("fact"))
           for i, s in enumerate(d["scenes"], 1):
-              print(i, s.get("place"), "|", s.get("camera_move"), "|", " / ".join(f'{c["name"]}: {c["line"]}' for c in s["characters"]))
+              print(i, s.get("place"), "|", s.get("camera_move"), "|", s.get("narration", ""), "|", s.get("hud", ""), "|", " / ".join(f'{c["name"]}: {c["line"]}' for c in s["characters"]))
           PY
 
       - name: Render video (45 min se kam)
         timeout-minutes: 45
         env:
           MUSIC_MODE: synth
-          KOKORO_VOICE: am_michael
+          KOKORO_VOICE: am_michael       # narrator ki awaaz
           EDGE_VOICE: en-US-GuyNeural    # Kokoro fail ho to backup awaaz
           VOICE_SPEED: "1.0"
           HF_HUB_DISABLE_TELEMETRY: "1"
@@ -96,9 +130,10 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          # schedule run -> US prime time mein random waqt par publish; manual run -> foran public
-          SCHEDULE_PUBLISH: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
-          PUBLISH_WINDOW_UTC: "17:00-02:00"    # 12pm-9pm ET / 9am-6pm PT (agle din 02:00 UTC tak)
+          # schedule run (aur publish_now band wala manual run) -> neeche ke slots mein se ek random slot + random minute/second par live
+          SCHEDULE_PUBLISH: ${{ (github.event_name != 'workflow_dispatch' || inputs.publish_now == false) && 'true' || 'false' }}
+          # POST SLOTS (UTC ghante, 3 se 6 rakho): 16,18,20,22,0 = 12pm, 2pm, 4pm, 6pm, 8pm ET. Roz inmein se EK chuna jata hai, minute + second random.
+          POST_SLOTS_UTC: "16,18,20,22,0"
         run: python main.py
 
       - name: Keep video as artifact (manual runs only)
