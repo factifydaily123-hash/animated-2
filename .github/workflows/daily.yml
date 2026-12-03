@@ -27,7 +27,7 @@ concurrency:                 # do runs ek saath na chalein (history.json push co
   cancel-in-progress: false
 
 env:
-  STORY_STYLE: suspense          # suspense = "You come home and..." story + HUD board; purana explainer chahiye to: parable
+  STORY_STYLE: pov               # pov = reference video jaisa flat-2D "What if you..." series (default); purane: suspense (3D + HUD) / parable
   SERIES_MODE: "1"               # 1 = 4-5 parts ki series (roz ek part, khatam hone par nayi story); 0 = purani roz nayi single story
   SERIES_MIN: "4"               # series mein kam se kam parts
   SERIES_MAX: "5"               # series mein zyada se zyada parts
@@ -122,7 +122,7 @@ jobs:
           MUSIC_MODE: synth
           KOKORO_VOICE: am_michael       # narrator ki awaaz
           EDGE_VOICE: en-US-GuyNeural    # Kokoro fail ho to backup awaaz
-          VOICE_SPEED: "1.12"        # energetic narrator (voice.py _energize bhi lagta hai)
+          # awaaz/pitch/speed voice_profile.json se aati hai (reference narrator se naapi hui); override chahiye to VOICE_SPEED / VOICE_PITCH set karo
           HF_HUB_DISABLE_TELEMETRY: "1"
         run: |
           fc-cache -f
