@@ -1,0 +1,11 @@
+requests
+Pillow
+numpy
+scipy                  # sirf voice_match.py ke liye (pehle requirements mein nahi tha)
+opencv-python-headless
+soundfile
+edge-tts>=7.0.0        # PEHLI awaaz (natural). Purane version Microsoft server se 403 khaate hain, isliye >=7
+kokoro>=0.9.4          # backup awaaz (edge fail ho to); torch workflow mein CPU wheel se lagta hai
+google-api-python-client
+google-auth
+google-auth-httplib2
