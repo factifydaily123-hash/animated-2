@@ -157,5 +157,18 @@
   "video_id": "8jrBuf7smDM",
   "slot": 22,
   "publish_at": "2026-12-02T22:22:41Z"
+ },
+ {
+  "topic": "You buy a smart mirror that begins predicting your every move and locking your doors before you even think of them. - part 1",
+  "title": "Your Smart Mirror Just Locked Every Door And Counted Down (Part 1/4)",
+  "seed": "genre:tech-gone-wrong",
+  "series": "2026-12-03-your-smart-mirror-knows-you-to",
+  "part": 1,
+  "genre": "tech-gone-wrong",
+  "hud": "LOCK STATUS",
+  "date": "2026-12-03",
+  "video_id": "1g1R7dJJD1c",
+  "slot": 20,
+  "publish_at": "2026-12-03T20:04:43Z"
  }
 ]
