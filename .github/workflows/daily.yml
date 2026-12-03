@@ -120,9 +120,11 @@ jobs:
         timeout-minutes: 45
         env:
           MUSIC_MODE: synth
-          KOKORO_VOICE: am_michael       # narrator ki awaaz
-          EDGE_VOICE: en-US-GuyNeural    # Kokoro fail ho to backup awaaz
-          # awaaz/pitch/speed voice_profile.json se aati hai (reference narrator se naapi hui); override chahiye to VOICE_SPEED / VOICE_PITCH set karo
+          VOICE_ORDER: "edge,kokoro"       # pehle edge-tts (natural), fail ho to Kokoro. Sirf Kokoro chahiye: "kokoro"
+          EDGE_VOICE: en-US-AndrewNeural   # voice_test workflow chala kar sun kar badlo (GuyNeural, BrianNeural, ChristopherNeural ...)
+          EDGE_RATE: "+6%"                 # tez/dheere: "+0%" ... "+15%"
+          KOKORO_VOICE: am_michael         # backup awaaz
+          CAP_WORDS: "2"                   # caption mein ek waqt par kitne lafz (reference video: 1-2)
           HF_HUB_DISABLE_TELEMETRY: "1"
         run: |
           fc-cache -f
