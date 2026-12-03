@@ -27,7 +27,7 @@ concurrency:                 # do runs ek saath na chalein (history.json push co
   cancel-in-progress: false
 
 env:
-  STORY_STYLE: pov               # pov = reference video jaisa flat-2D "What if you..." series (default); purane: suspense (3D + HUD) / parable
+  STORY_STYLE: roblox            # roblox = blocky Roblox-jaisa avatars + 3D-jaise maps (swords, bosses); pov = flat-2D "What if you..."; purane: suspense / parable
   SERIES_MODE: "1"               # 1 = 4-5 parts ki series (roz ek part, khatam hone par nayi story); 0 = purani roz nayi single story
   SERIES_MIN: "4"               # series mein kam se kam parts
   SERIES_MAX: "5"               # series mein zyada se zyada parts
