@@ -660,7 +660,7 @@ def pick_ingredients(used, hist=None):
 
 # ======================================================================================================== SERIES (3-5 parts, roz ek part, khatam hone par nayi story)
 SERIES_ON = STYLE == "suspense" and os.environ.get("SERIES_MODE", "1") != "0"        # SERIES_MODE=0 -> purani single-video mode
-SERIES_MIN, SERIES_MAX = int(os.environ.get("SERIES_MIN", "3")), int(os.environ.get("SERIES_MAX", "5"))
+SERIES_MIN, SERIES_MAX = int(os.environ.get("SERIES_MIN", "4")), int(os.environ.get("SERIES_MAX", "5"))
 
 SERIES_PREMISES = [   # reference video jaise: "you" ke saath ajeeb + believable situation, har part mein stakes badhte hain
     "You had 200 followers yesterday. This morning it says 4,000,000 and nobody will tell you why",
@@ -680,6 +680,20 @@ SERIES_PREMISES = [   # reference video jaise: "you" ke saath ajeeb + believable
     "You return a lost wallet and the owner offers a reward that doubles every minute",
     "Your whole town suddenly wants to buy the old tree in your backyard",
 ]
+
+SUSPENSE_GENRES = {   # har nayi series ek ALAG genre se shuru hoti hai; pichle 5 genres dobara nahi aate
+    "time-loop": "time slips, messages from the future or past, a day that repeats, clocks that disagree",
+    "missing-person": "someone vanishes or is replaced and only YOU notice; clues pile up in ordinary places",
+    "conspiracy": "everyone seems to be in on a secret about YOU; a quiet organisation, a hidden rule, a countdown",
+    "uncanny-home": "your own house, car or phone slowly stops behaving normally; familiar things feel slightly wrong",
+    "survival-clock": "a hard deadline and a shrinking resource (time, money, air, signal); every choice costs something",
+    "stranger-deal": "a mysterious person offers a tempting deal with a hidden catch that is revealed part by part",
+    "identity-twist": "someone claims to be you, knows you, or you discover you are not who you thought",
+    "small-town-secret": "a normal town, a strange tradition or rule, neighbours who all know something you do not",
+    "tech-gone-wrong": "an app, AI, camera or smart device knows too much and starts making decisions for you",
+    "heist-or-game": "you are pulled into a secret game, contest or job where the rules change every part",
+    "lost-and-found": "you find an object, key, tape or map that leads you through a chain of linked clues",
+}
 
 BIBLE_RULES = f"""You plan a MINI-SERIES of animated 'what would YOU do' Shorts told by a narrator in SECOND PERSON ("You come home...", "You open the comments..."). One part is posted per day, the series has {SERIES_MIN} to {SERIES_MAX} parts, then a brand new series starts.
 Style reference: a hypothetical situation where something small turns bigger and stranger every few seconds (followers explode, an offer doubles, a crowd grows, a clock runs down) and 'you' are the only one who does not know why. Every part ends on a cliffhanger where YOU must pick between two choices (A or B); the LAST part pays off every mystery with a satisfying twist.
@@ -730,13 +744,26 @@ def _bible(raw):
 
 
 def make_bible(recent, used):
-    """Nayi series ka plan: premise (list ya Gemini ka apna naya) + parts ka arc. 5 koshish."""
+    """Nayi series ka plan: pehle ALAG genre chuno (pichle 5 series ke genres chhod kar), phir us genre mein bilkul naya premise."""
     rnd = random.SystemRandom()
     forced = os.environ.get("FORCE_SEED", "").strip()
-    pool = [x for x in SERIES_PREMISES if x not in used] or SERIES_PREMISES
-    wild = (not forced) and rnd.random() < 0.4
-    seed = "wildcard" if wild else (forced or rnd.choice(pool))
-    idea = ("Invent a FRESH, specific, believable premise in this genre that is NOT in this list: " + " | ".join(SERIES_PREMISES[:6])) if wild else f"Premise to dramatize: {seed}."
+    hist = load_history()
+    seen = []                                                       # series ke genres, purane se naye (har series ek baar)
+    for h in hist:
+        g = h.get("genre")
+        if g and (not seen or seen[-1] != g):
+            seen.append(g)
+    avoid = set(seen[-5:])
+    genre = rnd.choice([g for g in SUSPENSE_GENRES if g not in avoid] or list(SUSPENSE_GENRES))
+    old_huds = [h.get("hud") for h in hist[-60:] if h.get("hud")]
+    seed = forced or "genre:" + genre
+    if forced:
+        idea = f"Premise to dramatize: {forced}. Genre feel: {genre} ({SUSPENSE_GENRES[genre]})."
+    else:
+        idea = (f"GENRE for this series: {genre} - {SUSPENSE_GENRES[genre]}. Invent a FRESH, specific, believable premise in this genre "
+                f"(different setting, different twist type and a different hud_label from the past ones"
+                + (f"; do NOT reuse these hud labels: {sorted(set(old_huds))[-12:]}" if old_huds else "") + "). "
+                "For style only (do not copy): " + " | ".join(rnd.sample(SERIES_PREMISES, 3)))
     cast = ["jake"] + rnd.sample([n for n in NAMES if n != "jake"], rnd.choice((3, 4)))
     err = ""
     for attempt in range(5):
@@ -751,6 +778,7 @@ def make_bible(recent, used):
             sid = datetime.date.today().isoformat() + "-" + re.sub(r"[^a-z0-9]+", "-", b["title"].lower()).strip("-")[:30]
             S = ser.new(b, sid)
             S["seed"] = seed
+            S["genre"] = genre
             print(f"NEW SERIES: {b['title']} ({b['total_parts']} parts) | cast {b['cast']} | HUD {b['hud_label']}")
             return S
         except Exception as e:
@@ -884,7 +912,7 @@ def main_series():
     print("SCRIPT:", d["title"], f"({len(d['scenes'])} scenes, ~{sum(est_sec(s) for s in d['scenes']):.0f}s, {sum(1 for s in d['scenes'] if s.get('phone'))} phone scenes)")
     ser.add_part(S, info)                                                   # series.json: git mein tabhi jati hai jab upload kamyab ho
     if not fb:
-        hist.append({"topic": f"{S['topic']} - part {n}", "title": d["title"], "seed": S.get("seed") or S["id"], "series": S["id"], "part": n,
+        hist.append({"topic": f"{S['topic']} - part {n}", "title": d["title"], "seed": S.get("seed") or S["id"], "series": S["id"], "part": n, "genre": S.get("genre", ""), "hud": S.get("hud_label", ""),
                      "date": datetime.date.today().isoformat()})
         json.dump(hist[-1000:], open(HISTORY, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
