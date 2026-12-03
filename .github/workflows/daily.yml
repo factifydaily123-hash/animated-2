@@ -28,8 +28,8 @@ concurrency:                 # do runs ek saath na chalein (history.json push co
 
 env:
   STORY_STYLE: suspense          # suspense = "You come home and..." story + HUD board; purana explainer chahiye to: parable
-  SERIES_MODE: "1"               # 1 = 3-5 parts ki series (roz ek part, khatam hone par nayi story); 0 = purani roz nayi single story
-  SERIES_MIN: "3"               # series mein kam se kam parts
+  SERIES_MODE: "1"               # 1 = 4-5 parts ki series (roz ek part, khatam hone par nayi story); 0 = purani roz nayi single story
+  SERIES_MIN: "4"               # series mein kam se kam parts
   SERIES_MAX: "5"               # series mein zyada se zyada parts
   DO_UPLOAD: ${{ (github.event_name == 'workflow_dispatch' && inputs.upload == false) && 'false' || 'true' }}
 
