@@ -1,0 +1,13 @@
+{
+ "voice": "am_michael",
+ "pitch": 1.13,
+ "speed": 1.14,
+ "target": {
+  "f0_median": 135.59,
+  "f0_p10": 98.16,
+  "f0_p90": 207.79,
+  "rate": 4.1,
+  "speech_frac": 0.61,
+  "rms": 0.13
+ }
+}

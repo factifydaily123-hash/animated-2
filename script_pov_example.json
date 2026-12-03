@@ -1,0 +1,346 @@
+{
+ "style": "pov",
+ "topic": "You wake up famous and nobody will tell you why",
+ "title": "You Woke Up Famous And Nobody Will Tell You Why (Part 1)",
+ "hook_text": "",
+ "description": "What if you woke up famous... and nobody would tell you why?\n\nA or B? Comment below and follow for Part 2.\n\n#shorts #storytime #whatif #animation #famous #wakeup",
+ "tags": [
+  "storytime",
+  "whatif",
+  "animation",
+  "famous",
+  "wakeup",
+  "shorts"
+ ],
+ "music_mood": "mysterious",
+ "fact": "",
+ "scenes": [
+  {
+   "flat": true,
+   "bg": "crowd",
+   "narration": "What if you woke up famous? But nobody would tell you why.",
+   "duration": 3.5,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "close",
+    "back": true
+   },
+   "badge": "DAY 1 · 4,000,000 FOLLOWERS",
+   "camera": "none"
+  },
+  {
+   "flat": true,
+   "bg": "wake",
+   "narration": "Your phone won't stop buzzing.",
+   "duration": 2.0,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "close",
+    "expr": "worry",
+    "dy": 0.02,
+    "dx": -0.18
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "Last night, you had 200 followers.",
+   "duration": 2.0,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "stat",
+    "a": "@you",
+    "b": "200"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "This morning, 4 million.",
+   "duration": 1.4,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "stat",
+    "a": "@you",
+    "b": "4.0M"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "900 missed calls overnight.",
+   "duration": 1.6,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "stat",
+    "a": "@you",
+    "b": "4.0M",
+    "tag": "OVERNIGHT"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "You open the comments. Every single one says the same thing.",
+   "duration": 3.0,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "list",
+    "a": "Comments · 1.2M"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "Thank you.",
+   "duration": 1.2,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "list",
+    "a": "Comments · 1.2M"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "color:purple",
+   "narration": "For what?",
+   "duration": 1.0,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "close",
+    "expr": "shock"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "street",
+   "narration": "You step outside.",
+   "duration": 1.5,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "mid",
+    "expr": "worry"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "crowd",
+   "narration": "The whole street stops.",
+   "duration": 1.6,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "mid",
+    "expr": "shock",
+    "dy": 0.02
+   }
+  },
+  {
+   "flat": true,
+   "bg": "street",
+   "narration": "A woman drops her coffee.",
+   "duration": 1.8,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "woman",
+    "size": "close",
+    "expr": "shock"
+   },
+   "extra": "coffee"
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "A kid starts filming.",
+   "duration": 1.6,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "rec"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "crowd",
+   "narration": "Someone whispers, It's really him.",
+   "duration": 2.4,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "mid",
+    "expr": "worry",
+    "dy": 0.02
+   },
+   "camera": "push"
+  },
+  {
+   "flat": true,
+   "bg": "crowd",
+   "narration": "You ask what you did.",
+   "duration": 1.6,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "mid",
+    "expr": "worry",
+    "dy": 0.01
+   }
+  },
+  {
+   "flat": true,
+   "bg": "street",
+   "narration": "They just smile and walk away.",
+   "duration": 2.2,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "mid",
+    "expr": "sad"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "You call your mom.",
+   "duration": 1.4,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "call",
+    "a": "Mom",
+    "b": "calling..."
+   }
+  },
+  {
+   "flat": true,
+   "bg": "color:brown",
+   "narration": "She's crying. Sweetheart, I'm not allowed to tell you.",
+   "duration": 3.0,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "mom",
+    "size": "close",
+    "expr": "cry"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "color:slate",
+   "narration": "Not allowed? By who?",
+   "duration": 1.6,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "hero",
+    "size": "close",
+    "expr": "neutral"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "You search your own name. Every result says the same thing.",
+   "duration": 2.8,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "search",
+    "a": "your name"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "Content unavailable.",
+   "duration": 1.4,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "search",
+    "a": "your name"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "Your best friend Jay finally picks up.",
+   "duration": 1.8,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "call",
+    "a": "Jay",
+    "b": "00:04"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "color:green",
+   "narration": "He laughs, then goes quiet. You really don't remember?",
+   "duration": 3.0,
+   "characters": [],
+   "camera_move": "push_in",
+   "bust": {
+    "who": "jay",
+    "size": "close",
+    "expr": "worry"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "dark",
+   "narration": "Then the line goes dead.",
+   "duration": 1.6,
+   "characters": [],
+   "camera_move": "push_in",
+   "phone": {
+    "kind": "call",
+    "a": "Jay",
+    "b": "call missed"
+   }
+  },
+  {
+   "flat": true,
+   "bg": "spot",
+   "narration": "That night, someone slides a note under your door. Four words in your own handwriting.",
+   "duration": 4.4,
+   "characters": [],
+   "camera_move": "push_in",
+   "extra": "note"
+  },
+  {
+   "flat": true,
+   "bg": "room",
+   "narration": "What do you do?",
+   "duration": 2.4,
+   "characters": [],
+   "camera_move": "push_in",
+   "end_card": {
+    "title": "WHAT DO YOU DO?",
+    "a": "WATCH IT",
+    "b": "BURN IT",
+    "footer": "COMMENT A OR B · PART 2 NEXT"
+   },
+   "camera": "none"
+  }
+ ]
+}
