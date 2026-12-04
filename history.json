@@ -170,5 +170,18 @@
   "video_id": "1g1R7dJJD1c",
   "slot": 20,
   "publish_at": "2026-12-03T20:04:43Z"
+ },
+ {
+  "topic": "You enter the grand sword tournament, but winning a match subtracts your remaining time to live. - part 1",
+  "title": "Winning This Roblox Duel Costs Your Real Life Time (Part 1/4)",
+  "seed": "genre:duel-tournament",
+  "series": "2026-12-04-the-midnight-arena-duel-secret",
+  "part": 1,
+  "genre": "duel-tournament",
+  "hud": "TIME LEFT",
+  "date": "2026-12-04",
+  "video_id": "2q2pCGHI_ok",
+  "slot": 18,
+  "publish_at": "2026-12-04T18:32:40Z"
  }
 ]
