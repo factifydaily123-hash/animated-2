@@ -3,7 +3,7 @@
  "title": "The Midnight Arena Duel Secret",
  "topic": "You enter the grand sword tournament, but winning a match subtracts your remaining time to live.",
  "total_parts": 4,
- "done_parts": 1,
+ "done_parts": 2,
  "hud_label": "TIME LEFT",
  "hud_value": "24 HOURS",
  "cast": [
@@ -43,6 +43,15 @@
    "hud_value": "",
    "date": "2026-12-04",
    "video_id": "2q2pCGHI_ok"
+  },
+  {
+   "n": 2,
+   "recap": "You face your best friend noob in the arena, but his timer is at zero and he reveals the tournament is a trap locked by iron doors.",
+   "choice_a": "Fight your friend",
+   "choice_b": "Throw the match",
+   "hud_value": "",
+   "date": "2026-12-05",
+   "video_id": "wyUcRPZs6lI"
   }
  ],
  "seed": "genre:duel-tournament",
