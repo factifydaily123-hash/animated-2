@@ -3,7 +3,7 @@
  "title": "The Midnight Arena Duel Secret",
  "topic": "You enter the grand sword tournament, but winning a match subtracts your remaining time to live.",
  "total_parts": 4,
- "done_parts": 2,
+ "done_parts": 3,
  "hud_label": "TIME LEFT",
  "hud_value": "24 HOURS",
  "cast": [
@@ -52,6 +52,15 @@
    "hud_value": "",
    "date": "2026-12-05",
    "video_id": "wyUcRPZs6lI"
+  },
+  {
+   "n": 3,
+   "recap": "Kid warns you that the arena trophy runs on stolen memories from your own past.",
+   "choice_a": "Fight the final boss",
+   "choice_b": "Smash the gold trophy",
+   "hud_value": "",
+   "date": "2026-12-06",
+   "video_id": "egPJieVw11s"
   }
  ],
  "seed": "genre:duel-tournament",

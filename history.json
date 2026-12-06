@@ -196,5 +196,18 @@
   "video_id": "wyUcRPZs6lI",
   "slot": 20,
   "publish_at": "2026-12-05T20:39:52Z"
+ },
+ {
+  "topic": "You enter the grand sword tournament, but winning a match subtracts your remaining time to live. - part 3",
+  "title": "The Midnight Arena Duel Secret Part 3 (Part 3/4)",
+  "seed": "genre:duel-tournament",
+  "series": "2026-12-04-the-midnight-arena-duel-secret",
+  "part": 3,
+  "genre": "duel-tournament",
+  "hud": "TIME LEFT",
+  "date": "2026-12-06",
+  "video_id": "egPJieVw11s",
+  "slot": 0,
+  "publish_at": "2026-12-07T00:23:35Z"
  }
 ]
