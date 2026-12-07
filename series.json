@@ -3,7 +3,7 @@
  "title": "The Midnight Arena Duel Secret",
  "topic": "You enter the grand sword tournament, but winning a match subtracts your remaining time to live.",
  "total_parts": 4,
- "done_parts": 3,
+ "done_parts": 4,
  "hud_label": "TIME LEFT",
  "hud_value": "24 HOURS",
  "cast": [
@@ -61,9 +61,40 @@
    "hud_value": "",
    "date": "2026-12-06",
    "video_id": "egPJieVw11s"
+  },
+  {
+   "n": 4,
+   "recap": "You smash the trophy, break the curse, and escape the arena.",
+   "choice_a": "",
+   "choice_b": "",
+   "hud_value": "",
+   "date": "2026-12-07",
+   "video_id": "P2qKJzPYBxw"
   }
  ],
  "seed": "genre:duel-tournament",
  "genre": "duel-tournament",
- "style": "roblox"
+ "style": "roblox",
+ "state": {
+  "hero": {
+   "prop": "none",
+   "glow": "gold",
+   "status": "normal"
+  },
+  "kid": {
+   "prop": "none",
+   "glow": "gold",
+   "status": "normal"
+  },
+  "ghost": {
+   "prop": "none",
+   "glow": "gold",
+   "status": "normal"
+  },
+  "noob": {
+   "prop": "none",
+   "glow": "gold",
+   "status": "normal"
+  }
+ }
 }

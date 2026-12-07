@@ -209,5 +209,18 @@
   "video_id": "egPJieVw11s",
   "slot": 0,
   "publish_at": "2026-12-07T00:23:35Z"
+ },
+ {
+  "topic": "You enter the grand sword tournament, but winning a match subtracts your remaining time to live. - part 4",
+  "title": "The Truth Behind The Midnight Arena (Part 4/4)",
+  "seed": "genre:duel-tournament",
+  "series": "2026-12-04-the-midnight-arena-duel-secret",
+  "part": 4,
+  "genre": "duel-tournament",
+  "hud": "TIME LEFT",
+  "date": "2026-12-07",
+  "video_id": "P2qKJzPYBxw",
+  "slot": 22,
+  "publish_at": "2026-12-07T22:26:40Z"
  }
 ]
