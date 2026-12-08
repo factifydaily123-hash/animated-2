@@ -222,5 +222,18 @@
   "video_id": "P2qKJzPYBxw",
   "slot": 22,
   "publish_at": "2026-12-07T22:26:40Z"
+ },
+ {
+  "topic": "A locked stone door appears in the town square and whispers your real name every time you touch it. - part 1",
+  "title": "The Door That Knows Your Real Name (Part 1/4)",
+  "seed": "genre:forbidden-door",
+  "series": "2026-12-08-the-door-that-woke-up",
+  "part": 1,
+  "genre": "forbidden-door",
+  "hud": "DOOR WHISPERS",
+  "date": "2026-12-08",
+  "video_id": "MZs2IPaQI64",
+  "slot": 18,
+  "publish_at": "2026-12-08T18:37:20Z"
  }
 ]
