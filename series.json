@@ -3,7 +3,7 @@
  "title": "The Door That Woke Up",
  "topic": "A locked stone door appears in the town square and whispers your real name every time you touch it.",
  "total_parts": 4,
- "done_parts": 1,
+ "done_parts": 2,
  "hud_label": "DOOR WHISPERS",
  "hud_value": "0",
  "cast": [
@@ -67,8 +67,8 @@
   },
   "girl": {
    "prop": "none",
-   "glow": "pink",
-   "status": "normal",
+   "glow": "green",
+   "status": "cursed",
    "note": "Points at the key"
   }
  },
@@ -81,6 +81,15 @@
    "hud_value": "",
    "date": "2026-12-08",
    "video_id": "MZs2IPaQI64"
+  },
+  {
+   "n": 2,
+   "recap": "You unlocked the door to a dark town copy, and your friend's eyes turned green.",
+   "choice_a": "Step inside",
+   "choice_b": "Slam door shut",
+   "hud_value": "",
+   "date": "2026-12-10",
+   "video_id": "Vut76t2q1Hc"
   }
  ],
  "seed": "genre:forbidden-door",
