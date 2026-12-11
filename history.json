@@ -248,5 +248,18 @@
   "video_id": "Vut76t2q1Hc",
   "slot": 16,
   "publish_at": "2026-12-10T16:32:57Z"
+ },
+ {
+  "topic": "A locked stone door appears in the town square and whispers your real name every time you touch it. - part 3",
+  "title": "The Door Is A Computer Screen (Part 3/4)",
+  "seed": "genre:forbidden-door",
+  "series": "2026-12-08-the-door-that-woke-up",
+  "part": 3,
+  "genre": "forbidden-door",
+  "hud": "DOOR WHISPERS",
+  "date": "2026-12-11",
+  "video_id": "KgfA1sDfee4",
+  "slot": 0,
+  "publish_at": "2026-12-12T00:13:14Z"
  }
 ]

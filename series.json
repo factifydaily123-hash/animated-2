@@ -3,7 +3,7 @@
  "title": "The Door That Woke Up",
  "topic": "A locked stone door appears in the town square and whispers your real name every time you touch it.",
  "total_parts": 4,
- "done_parts": 2,
+ "done_parts": 3,
  "hud_label": "DOOR WHISPERS",
  "hud_value": "0",
  "cast": [
@@ -44,32 +44,32 @@
   "hero": {
    "prop": "none",
    "glow": "purple",
-   "status": "normal",
-   "note": "Holds the heavy brass key"
+   "status": "powered",
+   "note": "Holds the glowing key near the open door"
   },
   "king": {
    "prop": "none",
    "glow": "gold",
    "status": "normal",
-   "note": "Watches the hero angrily"
+   "note": "Tries to stop the door from staying open"
   },
   "mage": {
    "prop": "staff",
    "glow": "purple",
    "status": "normal",
-   "note": "Warns about the magic"
+   "note": "Holds staff up to protect the path"
   },
   "villain": {
    "prop": "none",
    "glow": "green",
    "status": "normal",
-   "note": "Plots in the shadows"
+   "note": "Blocks the escape route in the dark"
   },
   "girl": {
    "prop": "none",
-   "glow": "green",
+   "glow": "purple",
    "status": "cursed",
-   "note": "Points at the key"
+   "note": "Cursed eyes watch the real world light"
   }
  },
  "parts": [
@@ -90,6 +90,15 @@
    "hud_value": "",
    "date": "2026-12-10",
    "video_id": "Vut76t2q1Hc"
+  },
+  {
+   "n": 3,
+   "recap": "The mage reveals that the town is just a game inside a computer and the door leads to the real world.",
+   "choice_a": "Trust the mage",
+   "choice_b": "Run to the king",
+   "hud_value": "",
+   "date": "2026-12-11",
+   "video_id": "KgfA1sDfee4"
   }
  ],
  "seed": "genre:forbidden-door",
