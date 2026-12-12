@@ -3,7 +3,7 @@
  "title": "The Door That Woke Up",
  "topic": "A locked stone door appears in the town square and whispers your real name every time you touch it.",
  "total_parts": 4,
- "done_parts": 3,
+ "done_parts": 4,
  "hud_label": "DOOR WHISPERS",
  "hud_value": "0",
  "cast": [
@@ -45,31 +45,31 @@
    "prop": "none",
    "glow": "purple",
    "status": "powered",
-   "note": "Holds the glowing key near the open door"
+   "note": "Stepped through to the real world"
   },
   "king": {
    "prop": "none",
    "glow": "gold",
    "status": "normal",
-   "note": "Tries to stop the door from staying open"
+   "note": "Stands proud in the game"
   },
   "mage": {
    "prop": "staff",
    "glow": "purple",
    "status": "normal",
-   "note": "Holds staff up to protect the path"
+   "note": "Lowers his glowing staff"
   },
   "villain": {
    "prop": "none",
    "glow": "green",
    "status": "normal",
-   "note": "Blocks the escape route in the dark"
+   "note": "Vanishes into the dark code"
   },
   "girl": {
    "prop": "none",
-   "glow": "purple",
-   "status": "cursed",
-   "note": "Cursed eyes watch the real world light"
+   "glow": "pink",
+   "status": "normal",
+   "note": "Waves goodbye from the path"
   }
  },
  "parts": [
@@ -99,6 +99,15 @@
    "hud_value": "",
    "date": "2026-12-11",
    "video_id": "KgfA1sDfee4"
+  },
+  {
+   "n": 4,
+   "recap": "You found out the game was real and you were the player all along.",
+   "choice_a": "",
+   "choice_b": "",
+   "hud_value": "",
+   "date": "2026-12-12",
+   "video_id": "OM0dSZSGv_E"
   }
  ],
  "seed": "genre:forbidden-door",
