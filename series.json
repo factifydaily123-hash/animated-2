@@ -1,116 +1,82 @@
 {
- "id": "2026-12-08-the-door-that-woke-up",
- "title": "The Door That Woke Up",
- "topic": "A locked stone door appears in the town square and whispers your real name every time you touch it.",
+ "id": "2026-12-13-you-keep-waking-up-yesterday",
+ "title": "You Keep Waking Up Yesterday",
+ "topic": "Every time the town clock strikes midnight, the entire world resets, but you remember everything from the day before.",
  "total_parts": 4,
- "done_parts": 4,
- "hud_label": "DOOR WHISPERS",
- "hud_value": "0",
+ "done_parts": 1,
+ "hud_label": "DAY LOOP",
+ "hud_value": "DAY 1",
  "cast": [
   "hero",
-  "king",
-  "girl",
-  "mage",
-  "villain"
+  "kid",
+  "guard",
+  "king"
  ],
  "arc": [
   {
-   "beat": "A giant stone door appears in the middle of town with no keyhole. A heavy brass key suddenly falls into your pocket.",
-   "choice_a": "Open the door",
-   "choice_b": "Throw key away"
+   "beat": "You spawn in the town square and the clock strikes midnight, suddenly resetting the sun and making the guard repeat his exact morning words.",
+   "choice_a": "Warn the guard",
+   "choice_b": "Run to the castle"
   },
   {
-   "beat": "You unlock the door, but instead of a room, it shows a dark copy of the town where shadows are moving on their own.",
-   "choice_a": "Step inside",
-   "choice_b": "Slam door shut"
+   "beat": "You try a different path today, but the kid stops you and hands you a note written in your own handwriting about tomorrow.",
+   "choice_a": "Read the note",
+   "choice_b": "Ignore the note"
   },
   {
-   "beat": "The mage warns you that the door leads to the real world and this town is just a game inside a computer.",
-   "choice_a": "Trust the mage",
-   "choice_b": "Run to the king"
+   "beat": "You reach the king to tell him about the loop, but he shows you a giant calendar where today has already been crossed out a thousand times.",
+   "choice_a": "Break the clock",
+   "choice_b": "Steal the calendar"
   },
   {
-   "beat": "You reach the end of the dark path and realize the villain is you from the outside world playing this game.",
+   "beat": "You smash the town clock and discover the entire world is just a recording playing backwards for the king's amusement.",
    "choice_a": "THE END",
    "choice_b": "THE END"
   }
  ],
  "theme": {
-  "glow": "purple",
+  "glow": "cyan",
   "grade": "neon",
-  "motif": "stone runes"
+  "motif": "melting clock"
  },
  "state": {
   "hero": {
    "prop": "none",
-   "glow": "purple",
-   "status": "powered",
-   "note": "Stepped through to the real world"
+   "glow": "cyan",
+   "status": "cursed",
+   "note": "Holding cracked clock"
   },
-  "king": {
+  "guard": {
+   "prop": "shield",
+   "glow": "green",
+   "status": "normal",
+   "note": "Guarding square"
+  },
+  "kid": {
    "prop": "none",
    "glow": "gold",
    "status": "normal",
-   "note": "Stands proud in the game"
+   "note": "Disappeared in fog"
   },
-  "mage": {
-   "prop": "staff",
-   "glow": "purple",
+  "king": {
+   "prop": "sword",
+   "glow": "red",
    "status": "normal",
-   "note": "Lowers his glowing staff"
-  },
-  "villain": {
-   "prop": "none",
-   "glow": "green",
-   "status": "normal",
-   "note": "Vanishes into the dark code"
-  },
-  "girl": {
-   "prop": "none",
-   "glow": "pink",
-   "status": "normal",
-   "note": "Waves goodbye from the path"
+   "note": "Demanding the clock"
   }
  },
  "parts": [
   {
    "n": 1,
-   "recap": "A mysterious stone door appeared in town and whispered your name, then a glowing brass key fell into your pocket.",
-   "choice_a": "Open the door now",
-   "choice_b": "Hide the brass key",
+   "recap": "You woke up in a time loop, received a mysterious cyan clock from a kid, and learned the king knows about the reset.",
+   "choice_a": "Break the clock",
+   "choice_b": "Give to king",
    "hud_value": "",
-   "date": "2026-12-08",
-   "video_id": "MZs2IPaQI64"
-  },
-  {
-   "n": 2,
-   "recap": "You unlocked the door to a dark town copy, and your friend's eyes turned green.",
-   "choice_a": "Step inside",
-   "choice_b": "Slam door shut",
-   "hud_value": "",
-   "date": "2026-12-10",
-   "video_id": "Vut76t2q1Hc"
-  },
-  {
-   "n": 3,
-   "recap": "The mage reveals that the town is just a game inside a computer and the door leads to the real world.",
-   "choice_a": "Trust the mage",
-   "choice_b": "Run to the king",
-   "hud_value": "",
-   "date": "2026-12-11",
-   "video_id": "KgfA1sDfee4"
-  },
-  {
-   "n": 4,
-   "recap": "You found out the game was real and you were the player all along.",
-   "choice_a": "",
-   "choice_b": "",
-   "hud_value": "",
-   "date": "2026-12-12",
-   "video_id": "OM0dSZSGv_E"
+   "date": "2026-12-13",
+   "video_id": "pD3fK3Q_dRk"
   }
  ],
- "seed": "genre:forbidden-door",
- "genre": "forbidden-door",
+ "seed": "genre:time-glitch",
+ "genre": "time-glitch",
  "style": "roblox"
 }

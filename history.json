@@ -274,5 +274,18 @@
   "video_id": "OM0dSZSGv_E",
   "slot": 20,
   "publish_at": "2026-12-12T20:00:17Z"
+ },
+ {
+  "topic": "Every time the town clock strikes midnight, the entire world resets, but you remember everything from the day before. - part 1",
+  "title": "The Clock Strikes Twelve And You Wake Up Again (Part 1/4)",
+  "seed": "genre:time-glitch",
+  "series": "2026-12-13-you-keep-waking-up-yesterday",
+  "part": 1,
+  "genre": "time-glitch",
+  "hud": "DAY LOOP",
+  "date": "2026-12-13",
+  "video_id": "pD3fK3Q_dRk",
+  "slot": 22,
+  "publish_at": "2026-12-13T22:08:21Z"
  }
 ]
