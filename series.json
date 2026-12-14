@@ -3,7 +3,7 @@
  "title": "You Keep Waking Up Yesterday",
  "topic": "Every time the town clock strikes midnight, the entire world resets, but you remember everything from the day before.",
  "total_parts": 4,
- "done_parts": 1,
+ "done_parts": 2,
  "hud_label": "DAY LOOP",
  "hud_value": "DAY 1",
  "cast": [
@@ -44,25 +44,25 @@
    "prop": "none",
    "glow": "cyan",
    "status": "cursed",
-   "note": "Holding cracked clock"
+   "note": "Holding secret warning note"
   },
   "guard": {
    "prop": "shield",
    "glow": "green",
    "status": "normal",
-   "note": "Guarding square"
+   "note": "Guarding the town square"
   },
   "kid": {
    "prop": "none",
-   "glow": "gold",
+   "glow": "blue",
    "status": "normal",
-   "note": "Disappeared in fog"
+   "note": "Escaped into thick fog"
   },
   "king": {
    "prop": "sword",
    "glow": "red",
-   "status": "normal",
-   "note": "Demanding the clock"
+   "status": "powered",
+   "note": "Demanding the secret note"
   }
  },
  "parts": [
@@ -74,6 +74,15 @@
    "hud_value": "",
    "date": "2026-12-13",
    "video_id": "pD3fK3Q_dRk"
+  },
+  {
+   "n": 2,
+   "recap": "You found a note in your own handwriting warning you not to trust the king.",
+   "choice_a": "Show king the note",
+   "choice_b": "Run into the fog",
+   "hud_value": "",
+   "date": "2026-12-14",
+   "video_id": "FUaQmDYRFV4"
   }
  ],
  "seed": "genre:time-glitch",
