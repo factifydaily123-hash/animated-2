@@ -300,5 +300,18 @@
   "video_id": "FUaQmDYRFV4",
   "slot": 0,
   "publish_at": "2026-12-15T00:38:33Z"
+ },
+ {
+  "topic": "Every time the town clock strikes midnight, the entire world resets, but you remember everything from the day before. - part 3",
+  "title": "The King's Secret Calendar In The Loop (Part 3/4)",
+  "seed": "genre:time-glitch",
+  "series": "2026-12-13-you-keep-waking-up-yesterday",
+  "part": 3,
+  "genre": "time-glitch",
+  "hud": "DAY LOOP",
+  "date": "2026-12-15",
+  "video_id": "AK2je4WCQcM",
+  "slot": 22,
+  "publish_at": "2026-12-15T22:05:57Z"
  }
 ]

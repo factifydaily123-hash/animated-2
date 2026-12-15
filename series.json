@@ -3,7 +3,7 @@
  "title": "You Keep Waking Up Yesterday",
  "topic": "Every time the town clock strikes midnight, the entire world resets, but you remember everything from the day before.",
  "total_parts": 4,
- "done_parts": 2,
+ "done_parts": 3,
  "hud_label": "DAY LOOP",
  "hud_value": "DAY 1",
  "cast": [
@@ -44,25 +44,25 @@
    "prop": "none",
    "glow": "cyan",
    "status": "cursed",
-   "note": "Holding secret warning note"
+   "note": "Trapped in throne room with the king"
   },
   "guard": {
    "prop": "shield",
    "glow": "green",
    "status": "normal",
-   "note": "Guarding the town square"
+   "note": "Guarding the sealed castle doors"
   },
   "kid": {
    "prop": "none",
-   "glow": "blue",
+   "glow": "green",
    "status": "normal",
-   "note": "Escaped into thick fog"
+   "note": "Hiding safely in the thick town fog"
   },
   "king": {
    "prop": "sword",
    "glow": "red",
    "status": "powered",
-   "note": "Demanding the secret note"
+   "note": "Revealed the thousand-day reset calendar"
   }
  },
  "parts": [
@@ -83,6 +83,15 @@
    "hud_value": "",
    "date": "2026-12-14",
    "video_id": "FUaQmDYRFV4"
+  },
+  {
+   "n": 3,
+   "recap": "You reached the king and discovered a giant calendar showing today has already reset a thousand times before.",
+   "choice_a": "Break the clock",
+   "choice_b": "Steal the calendar",
+   "hud_value": "",
+   "date": "2026-12-15",
+   "video_id": "AK2je4WCQcM"
   }
  ],
  "seed": "genre:time-glitch",
