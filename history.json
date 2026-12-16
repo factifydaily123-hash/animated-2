@@ -313,5 +313,18 @@
   "video_id": "AK2je4WCQcM",
   "slot": 22,
   "publish_at": "2026-12-15T22:05:57Z"
+ },
+ {
+  "topic": "Every time the town clock strikes midnight, the entire world resets, but you remember everything from the day before. - part 4",
+  "title": "You Break The Final Clock And See The Truth (Part 4/4)",
+  "seed": "genre:time-glitch",
+  "series": "2026-12-13-you-keep-waking-up-yesterday",
+  "part": 4,
+  "genre": "time-glitch",
+  "hud": "DAY LOOP",
+  "date": "2026-12-16",
+  "video_id": "A959Lnjokjc",
+  "slot": 20,
+  "publish_at": "2026-12-16T20:42:40Z"
  }
 ]

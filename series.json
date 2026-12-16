@@ -3,7 +3,7 @@
  "title": "You Keep Waking Up Yesterday",
  "topic": "Every time the town clock strikes midnight, the entire world resets, but you remember everything from the day before.",
  "total_parts": 4,
- "done_parts": 3,
+ "done_parts": 4,
  "hud_label": "DAY LOOP",
  "hud_value": "DAY 1",
  "cast": [
@@ -43,25 +43,25 @@
   "hero": {
    "prop": "none",
    "glow": "cyan",
-   "status": "cursed",
+   "status": "normal",
    "note": "Trapped in throne room with the king"
   },
   "guard": {
-   "prop": "shield",
+   "prop": "none",
    "glow": "green",
    "status": "normal",
    "note": "Guarding the sealed castle doors"
   },
   "kid": {
    "prop": "none",
-   "glow": "green",
+   "glow": "cyan",
    "status": "normal",
    "note": "Hiding safely in the thick town fog"
   },
   "king": {
-   "prop": "sword",
+   "prop": "none",
    "glow": "red",
-   "status": "powered",
+   "status": "normal",
    "note": "Revealed the thousand-day reset calendar"
   }
  },
@@ -92,6 +92,15 @@
    "hud_value": "",
    "date": "2026-12-15",
    "video_id": "AK2je4WCQcM"
+  },
+  {
+   "n": 4,
+   "recap": "You smashed the clock, defeated the king, and revealed the world was just a game replay.",
+   "choice_a": "",
+   "choice_b": "",
+   "hud_value": "",
+   "date": "2026-12-16",
+   "video_id": "A959Lnjokjc"
   }
  ],
  "seed": "genre:time-glitch",
