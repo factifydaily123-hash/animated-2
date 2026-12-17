@@ -326,5 +326,18 @@
   "video_id": "A959Lnjokjc",
   "slot": 20,
   "publish_at": "2026-12-16T20:42:40Z"
+ },
+ {
+  "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake. - part 1",
+  "title": "The Sign Has Three Rules to Survive (Part 1/4)",
+  "seed": "genre:strange-rules",
+  "series": "2026-12-17-the-strange-rules-of-spawn-tow",
+  "part": 1,
+  "genre": "strange-rules",
+  "hud": "ACTIVE RULE",
+  "date": "2026-12-17",
+  "video_id": "2-Oh_eEJfmo",
+  "slot": 16,
+  "publish_at": "2026-12-18T16:19:56Z"
  }
 ]

@@ -1,35 +1,35 @@
 {
- "id": "2026-12-13-you-keep-waking-up-yesterday",
- "title": "You Keep Waking Up Yesterday",
- "topic": "Every time the town clock strikes midnight, the entire world resets, but you remember everything from the day before.",
+ "id": "2026-12-17-the-strange-rules-of-spawn-tow",
+ "title": "The Strange Rules of Spawn Town",
+ "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake.",
  "total_parts": 4,
- "done_parts": 4,
- "hud_label": "DAY LOOP",
- "hud_value": "DAY 1",
+ "done_parts": 1,
+ "hud_label": "ACTIVE RULE",
+ "hud_value": "RULE 1",
  "cast": [
   "hero",
-  "kid",
-  "guard",
-  "king"
+  "knight",
+  "mage",
+  "kid"
  ],
  "arc": [
   {
-   "beat": "You spawn in the town square and the clock strikes midnight, suddenly resetting the sun and making the guard repeat his exact morning words.",
-   "choice_a": "Warn the guard",
-   "choice_b": "Run to the castle"
+   "beat": "You spawn in a quiet town square where a glowing wooden sign lists three strict rules: never step on blue grass, never trade with the knight, and never trust the kid. Suddenly, a strange green fog rolls in, and the grass beneath your feet turns bright blue.",
+   "choice_a": "Step on stone",
+   "choice_b": "Run into fog"
   },
   {
-   "beat": "You try a different path today, but the kid stops you and hands you a note written in your own handwriting about tomorrow.",
-   "choice_a": "Read the note",
-   "choice_b": "Ignore the note"
+   "beat": "You avoided the blue grass, but the knight approaches you offering a legendary sword, claiming the sign's second rule was just a joke. However, the mage whispers from the shadows that the knight broke a rule yesterday and vanished for an hour.",
+   "choice_a": "Take the sword",
+   "choice_b": "Ask the mage"
   },
   {
-   "beat": "You reach the king to tell him about the loop, but he shows you a giant calendar where today has already been crossed out a thousand times.",
-   "choice_a": "Break the clock",
-   "choice_b": "Steal the calendar"
+   "beat": "You refused the knight's sword, but the kid suddenly laughs and tells you that every rule on the sign is actually written in reverse. A giant shadow monster appears above the town, and you realize the mage has been hiding behind the sign all along.",
+   "choice_a": "Trust the kid",
+   "choice_b": "Fight the shadow"
   },
   {
-   "beat": "You smash the town clock and discover the entire world is just a recording playing backwards for the king's amusement.",
+   "beat": "You followed the kid's advice and broke the final rule on purpose, causing the entire town to flip upside down and revealing that the rules were created by you before your memory was wiped. THE END",
    "choice_a": "THE END",
    "choice_b": "THE END"
   }
@@ -37,73 +37,46 @@
  "theme": {
   "glow": "cyan",
   "grade": "neon",
-  "motif": "melting clock"
+  "motif": "glowing warning signs"
  },
  "state": {
   "hero": {
    "prop": "none",
    "glow": "cyan",
-   "status": "normal",
-   "note": "Trapped in throne room with the king"
+   "status": "cursed",
+   "note": "frozen by glowing blue grass"
   },
-  "guard": {
-   "prop": "none",
-   "glow": "green",
+  "knight": {
+   "prop": "shield",
+   "glow": "red",
    "status": "normal",
-   "note": "Guarding the sealed castle doors"
+   "note": "offering shield to save you"
   },
   "kid": {
    "prop": "none",
    "glow": "cyan",
    "status": "normal",
-   "note": "Hiding safely in the thick town fog"
+   "note": "hiding a strange cyan stone"
   },
-  "king": {
-   "prop": "none",
-   "glow": "red",
+  "mage": {
+   "prop": "staff",
+   "glow": "purple",
    "status": "normal",
-   "note": "Revealed the thousand-day reset calendar"
+   "note": "warning you from the fog"
   }
  },
  "parts": [
   {
    "n": 1,
-   "recap": "You woke up in a time loop, received a mysterious cyan clock from a kid, and learned the king knows about the reset.",
-   "choice_a": "Break the clock",
-   "choice_b": "Give to king",
+   "recap": "A sign gave three rules, but the blue grass trapped you, forcing you to pick who to trust.",
+   "choice_a": "Trust the kid",
+   "choice_b": "Trust the knight",
    "hud_value": "",
-   "date": "2026-12-13",
-   "video_id": "pD3fK3Q_dRk"
-  },
-  {
-   "n": 2,
-   "recap": "You found a note in your own handwriting warning you not to trust the king.",
-   "choice_a": "Show king the note",
-   "choice_b": "Run into the fog",
-   "hud_value": "",
-   "date": "2026-12-14",
-   "video_id": "FUaQmDYRFV4"
-  },
-  {
-   "n": 3,
-   "recap": "You reached the king and discovered a giant calendar showing today has already reset a thousand times before.",
-   "choice_a": "Break the clock",
-   "choice_b": "Steal the calendar",
-   "hud_value": "",
-   "date": "2026-12-15",
-   "video_id": "AK2je4WCQcM"
-  },
-  {
-   "n": 4,
-   "recap": "You smashed the clock, defeated the king, and revealed the world was just a game replay.",
-   "choice_a": "",
-   "choice_b": "",
-   "hud_value": "",
-   "date": "2026-12-16",
-   "video_id": "A959Lnjokjc"
+   "date": "2026-12-17",
+   "video_id": "2-Oh_eEJfmo"
   }
  ],
- "seed": "genre:time-glitch",
- "genre": "time-glitch",
+ "seed": "genre:strange-rules",
+ "genre": "strange-rules",
  "style": "roblox"
 }
