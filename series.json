@@ -3,7 +3,7 @@
  "title": "The Strange Rules of Spawn Town",
  "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake.",
  "total_parts": 4,
- "done_parts": 1,
+ "done_parts": 2,
  "hud_label": "ACTIVE RULE",
  "hud_value": "RULE 1",
  "cast": [
@@ -47,10 +47,10 @@
    "note": "frozen by glowing blue grass"
   },
   "knight": {
-   "prop": "shield",
-   "glow": "red",
-   "status": "normal",
-   "note": "offering shield to save you"
+   "prop": "sword",
+   "glow": "cyan",
+   "status": "cursed",
+   "note": "holding cursed glowing sword"
   },
   "kid": {
    "prop": "none",
@@ -74,6 +74,15 @@
    "hud_value": "",
    "date": "2026-12-17",
    "video_id": "2-Oh_eEJfmo"
+  },
+  {
+   "n": 2,
+   "recap": "The knight offered you a forbidden sword, but the mage warned you that the knight broke the rules.",
+   "choice_a": "Grab the glowing sword",
+   "choice_b": "Jump into the portal",
+   "hud_value": "",
+   "date": "2026-12-18",
+   "video_id": "hdTbJL5sP4E"
   }
  ],
  "seed": "genre:strange-rules",

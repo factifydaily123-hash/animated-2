@@ -339,5 +339,18 @@
   "video_id": "2-Oh_eEJfmo",
   "slot": 16,
   "publish_at": "2026-12-18T16:19:56Z"
+ },
+ {
+  "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake. - part 2",
+  "title": "The Knight's Forbidden Weapon (Part 2/4)",
+  "seed": "genre:strange-rules",
+  "series": "2026-12-17-the-strange-rules-of-spawn-tow",
+  "part": 2,
+  "genre": "strange-rules",
+  "hud": "ACTIVE RULE",
+  "date": "2026-12-18",
+  "video_id": "hdTbJL5sP4E",
+  "slot": 22,
+  "publish_at": "2026-12-18T22:25:14Z"
  }
 ]
