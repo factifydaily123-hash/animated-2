@@ -3,7 +3,7 @@
  "title": "The Strange Rules of Spawn Town",
  "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake.",
  "total_parts": 4,
- "done_parts": 2,
+ "done_parts": 3,
  "hud_label": "ACTIVE RULE",
  "hud_value": "RULE 1",
  "cast": [
@@ -44,25 +44,25 @@
    "prop": "none",
    "glow": "cyan",
    "status": "cursed",
-   "note": "frozen by glowing blue grass"
+   "note": "Trapped by blue grass and mage beam"
   },
   "knight": {
    "prop": "sword",
    "glow": "cyan",
    "status": "cursed",
-   "note": "holding cursed glowing sword"
+   "note": "Running from the giant shadow monster"
   },
   "kid": {
    "prop": "none",
-   "glow": "cyan",
+   "glow": "gold",
    "status": "normal",
-   "note": "hiding a strange cyan stone"
+   "note": "Hiding near the collapsing sign"
   },
   "mage": {
    "prop": "staff",
    "glow": "purple",
    "status": "normal",
-   "note": "warning you from the fog"
+   "note": "Revealed as the mastermind behind the sign"
   }
  },
  "parts": [
@@ -83,6 +83,15 @@
    "hud_value": "",
    "date": "2026-12-18",
    "video_id": "hdTbJL5sP4E"
+  },
+  {
+   "n": 3,
+   "recap": "You discovered that the rules are reversed and the mage hid behind the sign all along, leaving you with a dangerous choice as the monster attacks.",
+   "choice_a": "Trust the kid",
+   "choice_b": "Fight the shadow",
+   "hud_value": "",
+   "date": "2026-12-19",
+   "video_id": "rw0KyjN3Db0"
   }
  ],
  "seed": "genre:strange-rules",

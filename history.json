@@ -352,5 +352,18 @@
   "video_id": "hdTbJL5sP4E",
   "slot": 22,
   "publish_at": "2026-12-18T22:25:14Z"
+ },
+ {
+  "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake. - part 3",
+  "title": "The Fake Rule That Changes Everything (Part 3/4)",
+  "seed": "genre:strange-rules",
+  "series": "2026-12-17-the-strange-rules-of-spawn-tow",
+  "part": 3,
+  "genre": "strange-rules",
+  "hud": "ACTIVE RULE",
+  "date": "2026-12-19",
+  "video_id": "rw0KyjN3Db0",
+  "slot": 0,
+  "publish_at": "2026-12-20T00:20:34Z"
  }
 ]
