@@ -365,5 +365,18 @@
   "video_id": "rw0KyjN3Db0",
   "slot": 0,
   "publish_at": "2026-12-20T00:20:34Z"
+ },
+ {
+  "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake. - part 4",
+  "title": "The Shocking Truth Behind The Spawn Town Rules (Part 4/4)",
+  "seed": "genre:strange-rules",
+  "series": "2026-12-17-the-strange-rules-of-spawn-tow",
+  "part": 4,
+  "genre": "strange-rules",
+  "hud": "ACTIVE RULE",
+  "date": "2026-12-20",
+  "video_id": "H6Xl31cEFEE",
+  "slot": 22,
+  "publish_at": "2026-12-20T22:03:54Z"
  }
 ]

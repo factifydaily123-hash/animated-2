@@ -3,7 +3,7 @@
  "title": "The Strange Rules of Spawn Town",
  "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake.",
  "total_parts": 4,
- "done_parts": 3,
+ "done_parts": 4,
  "hud_label": "ACTIVE RULE",
  "hud_value": "RULE 1",
  "cast": [
@@ -41,28 +41,28 @@
  },
  "state": {
   "hero": {
-   "prop": "none",
+   "prop": "sword",
    "glow": "cyan",
-   "status": "cursed",
-   "note": "Trapped by blue grass and mage beam"
+   "status": "normal",
+   "note": "Master of the spawn town rules"
   },
   "knight": {
    "prop": "sword",
    "glow": "cyan",
-   "status": "cursed",
-   "note": "Running from the giant shadow monster"
+   "status": "normal",
+   "note": "Back to normal guard duty"
   },
   "kid": {
    "prop": "none",
-   "glow": "gold",
+   "glow": "green",
    "status": "normal",
-   "note": "Hiding near the collapsing sign"
+   "note": "Smiling at the final victory"
   },
   "mage": {
    "prop": "staff",
    "glow": "purple",
    "status": "normal",
-   "note": "Revealed as the mastermind behind the sign"
+   "note": "Resting safely by the ruins"
   }
  },
  "parts": [
@@ -92,6 +92,15 @@
    "hud_value": "",
    "date": "2026-12-19",
    "video_id": "rw0KyjN3Db0"
+  },
+  {
+   "n": 4,
+   "recap": "You broke the final rule, flipped the town, and realized you created the rules yourself.",
+   "choice_a": "",
+   "choice_b": "",
+   "hud_value": "",
+   "date": "2026-12-20",
+   "video_id": "H6Xl31cEFEE"
   }
  ],
  "seed": "genre:strange-rules",
