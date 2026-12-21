@@ -1,35 +1,35 @@
 {
- "id": "2026-12-17-the-strange-rules-of-spawn-tow",
- "title": "The Strange Rules of Spawn Town",
- "topic": "You find a mysterious sign listing bizarre rules for survival, but one of them is completely fake.",
+ "id": "2026-12-21-the-sword-that-slices-through-",
+ "title": "The Sword That Slices Through Time",
+ "topic": "You pull a blank glowing sword from the stone, and every time you swing it, tomorrow happens five minutes faster.",
  "total_parts": 4,
- "done_parts": 4,
- "hud_label": "ACTIVE RULE",
- "hud_value": "RULE 1",
+ "done_parts": 1,
+ "hud_label": "TIME SLICE",
+ "hud_value": "DAY 1",
  "cast": [
   "hero",
-  "knight",
-  "mage",
-  "kid"
+  "ghost",
+  "rogue",
+  "villain"
  ],
  "arc": [
   {
-   "beat": "You spawn in a quiet town square where a glowing wooden sign lists three strict rules: never step on blue grass, never trade with the knight, and never trust the kid. Suddenly, a strange green fog rolls in, and the grass beneath your feet turns bright blue.",
-   "choice_a": "Step on stone",
-   "choice_b": "Run into fog"
+   "beat": "You pull a completely blank sword from the town square, and the sky instantly turns dark orange while a ghost player whispers a warning in chat.",
+   "choice_a": "Swing the blade",
+   "choice_b": "Drop the sword"
   },
   {
-   "beat": "You avoided the blue grass, but the knight approaches you offering a legendary sword, claiming the sign's second rule was just a joke. However, the mage whispers from the shadows that the knight broke a rule yesterday and vanished for an hour.",
-   "choice_a": "Take the sword",
-   "choice_b": "Ask the mage"
+   "beat": "When you swing the sword, the town clock spins wildly forward and the rogue appears, claiming your blade is eating the real world.",
+   "choice_a": "Trust the rogue",
+   "choice_b": "Fight the rogue"
   },
   {
-   "beat": "You refused the knight's sword, but the kid suddenly laughs and tells you that every rule on the sign is actually written in reverse. A giant shadow monster appears above the town, and you realize the mage has been hiding behind the sign all along.",
-   "choice_a": "Trust the kid",
-   "choice_b": "Fight the shadow"
+   "beat": "You face the dark sorcerer villain in the glowing arena, but he tells you that you are not a real player and the whole town is just a saved replay.",
+   "choice_a": "Break the sword",
+   "choice_b": "Keep swinging"
   },
   {
-   "beat": "You followed the kid's advice and broke the final rule on purpose, causing the entire town to flip upside down and revealing that the rules were created by you before your memory was wiped. THE END",
+   "beat": "You shatter the blade, revealing that you were the ghost all along and the next server update is about to delete the entire map.",
    "choice_a": "THE END",
    "choice_b": "THE END"
   }
@@ -37,73 +37,42 @@
  "theme": {
   "glow": "cyan",
   "grade": "neon",
-  "motif": "glowing warning signs"
+  "motif": "clock gears"
  },
  "state": {
   "hero": {
    "prop": "sword",
    "glow": "cyan",
-   "status": "normal",
-   "note": "Master of the spawn town rules"
+   "status": "normal"
   },
-  "knight": {
-   "prop": "sword",
-   "glow": "cyan",
-   "status": "normal",
-   "note": "Back to normal guard duty"
-  },
-  "kid": {
+  "ghost": {
    "prop": "none",
-   "glow": "green",
-   "status": "normal",
-   "note": "Smiling at the final victory"
+   "glow": "cyan",
+   "status": "normal"
   },
-  "mage": {
-   "prop": "staff",
+  "rogue": {
+   "prop": "none",
    "glow": "purple",
-   "status": "normal",
-   "note": "Resting safely by the ruins"
+   "status": "normal"
+  },
+  "villain": {
+   "prop": "staff",
+   "glow": "green",
+   "status": "powered"
   }
  },
  "parts": [
   {
    "n": 1,
-   "recap": "A sign gave three rules, but the blue grass trapped you, forcing you to pick who to trust.",
-   "choice_a": "Trust the kid",
-   "choice_b": "Trust the knight",
+   "recap": "You pulled a blank sword from the stone, turning the sky orange and summoning a ghost and a villain.",
+   "choice_a": "Swing at the villian",
+   "choice_b": "Run into the portal",
    "hud_value": "",
-   "date": "2026-12-17",
-   "video_id": "2-Oh_eEJfmo"
-  },
-  {
-   "n": 2,
-   "recap": "The knight offered you a forbidden sword, but the mage warned you that the knight broke the rules.",
-   "choice_a": "Grab the glowing sword",
-   "choice_b": "Jump into the portal",
-   "hud_value": "",
-   "date": "2026-12-18",
-   "video_id": "hdTbJL5sP4E"
-  },
-  {
-   "n": 3,
-   "recap": "You discovered that the rules are reversed and the mage hid behind the sign all along, leaving you with a dangerous choice as the monster attacks.",
-   "choice_a": "Trust the kid",
-   "choice_b": "Fight the shadow",
-   "hud_value": "",
-   "date": "2026-12-19",
-   "video_id": "rw0KyjN3Db0"
-  },
-  {
-   "n": 4,
-   "recap": "You broke the final rule, flipped the town, and realized you created the rules yourself.",
-   "choice_a": "",
-   "choice_b": "",
-   "hud_value": "",
-   "date": "2026-12-20",
-   "video_id": "H6Xl31cEFEE"
+   "date": "2026-12-21",
+   "video_id": "Lx0w9PintBY"
   }
  ],
- "seed": "genre:strange-rules",
- "genre": "strange-rules",
+ "seed": "genre:magic-swords",
+ "genre": "magic-swords",
  "style": "roblox"
 }
