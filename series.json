@@ -3,7 +3,7 @@
  "title": "The Sword That Slices Through Time",
  "topic": "You pull a blank glowing sword from the stone, and every time you swing it, tomorrow happens five minutes faster.",
  "total_parts": 4,
- "done_parts": 2,
+ "done_parts": 3,
  "hud_label": "TIME SLICE",
  "hud_value": "DAY 1",
  "cast": [
@@ -52,7 +52,7 @@
   },
   "rogue": {
    "prop": "none",
-   "glow": "green",
+   "glow": "gold",
    "status": "cursed"
   },
   "villain": {
@@ -79,6 +79,15 @@
    "hud_value": "",
    "date": "2026-12-22",
    "video_id": "RQ358td6CVY"
+  },
+  {
+   "n": 3,
+   "recap": "You learned the town is a saved replay and the villain tries to stop you from reaching the real game.",
+   "choice_a": "Break the replay",
+   "choice_b": "Delete the world",
+   "hud_value": "",
+   "date": "2026-12-23",
+   "video_id": "3O5XfTqOipg"
   }
  ],
  "seed": "genre:magic-swords",

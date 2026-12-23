@@ -404,5 +404,18 @@
   "video_id": "RQ358td6CVY",
   "slot": 16,
   "publish_at": "2026-12-23T16:37:02Z"
+ },
+ {
+  "topic": "You pull a blank glowing sword from the stone, and every time you swing it, tomorrow happens five minutes faster. - part 3",
+  "title": "The Town Is Just A Replay (Part 3/4)",
+  "seed": "genre:magic-swords",
+  "series": "2026-12-21-the-sword-that-slices-through-",
+  "part": 3,
+  "genre": "magic-swords",
+  "hud": "TIME SLICE",
+  "date": "2026-12-23",
+  "video_id": "3O5XfTqOipg",
+  "slot": 22,
+  "publish_at": "2026-12-23T22:17:36Z"
  }
 ]
