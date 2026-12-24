@@ -3,7 +3,7 @@
  "title": "The Sword That Slices Through Time",
  "topic": "You pull a blank glowing sword from the stone, and every time you swing it, tomorrow happens five minutes faster.",
  "total_parts": 4,
- "done_parts": 3,
+ "done_parts": 4,
  "hud_label": "TIME SLICE",
  "hud_value": "DAY 1",
  "cast": [
@@ -41,8 +41,8 @@
  },
  "state": {
   "hero": {
-   "prop": "sword",
-   "glow": "cyan",
+   "prop": "none",
+   "glow": "gold",
    "status": "normal"
   },
   "ghost": {
@@ -53,11 +53,11 @@
   "rogue": {
    "prop": "none",
    "glow": "gold",
-   "status": "cursed"
+   "status": "normal"
   },
   "villain": {
    "prop": "staff",
-   "glow": "green",
+   "glow": "gold",
    "status": "powered"
   }
  },
@@ -88,6 +88,15 @@
    "hud_value": "",
    "date": "2026-12-23",
    "video_id": "3O5XfTqOipg"
+  },
+  {
+   "n": 4,
+   "recap": "You shatter the blade, discover you are the ghost, and watch the server delete the entire map.",
+   "choice_a": "",
+   "choice_b": "",
+   "hud_value": "",
+   "date": "2026-12-24",
+   "video_id": "WLCtNm81XkA"
   }
  ],
  "seed": "genre:magic-swords",

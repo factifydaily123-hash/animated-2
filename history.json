@@ -417,5 +417,18 @@
   "video_id": "3O5XfTqOipg",
   "slot": 22,
   "publish_at": "2026-12-23T22:17:36Z"
+ },
+ {
+  "topic": "You pull a blank glowing sword from the stone, and every time you swing it, tomorrow happens five minutes faster. - part 4",
+  "title": "The Truth Behind The Glitching World (Part 4/4)",
+  "seed": "genre:magic-swords",
+  "series": "2026-12-21-the-sword-that-slices-through-",
+  "part": 4,
+  "genre": "magic-swords",
+  "hud": "TIME SLICE",
+  "date": "2026-12-24",
+  "video_id": "WLCtNm81XkA",
+  "slot": 18,
+  "publish_at": "2026-12-24T18:18:14Z"
  }
 ]
