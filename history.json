@@ -430,5 +430,18 @@
   "video_id": "WLCtNm81XkA",
   "slot": 18,
   "publish_at": "2026-12-24T18:18:14Z"
+ },
+ {
+  "topic": "You enter a mirror world where your reflection acts on its own and begins swapping places with real players one by one. - part 1",
+  "title": "The Glass Town Reflection Glitch Is Watching You (Part 1/4)",
+  "seed": "genre:mirror-map",
+  "series": "2026-12-25-the-glass-town-mirror-map-myst",
+  "part": 1,
+  "genre": "mirror-map",
+  "hud": "MIRROR SYNC",
+  "date": "2026-12-25",
+  "video_id": "H1XvmzzUtLI",
+  "slot": 0,
+  "publish_at": "2026-12-26T00:40:49Z"
  }
 ]

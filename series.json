@@ -1,35 +1,35 @@
 {
- "id": "2026-12-21-the-sword-that-slices-through-",
- "title": "The Sword That Slices Through Time",
- "topic": "You pull a blank glowing sword from the stone, and every time you swing it, tomorrow happens five minutes faster.",
+ "id": "2026-12-25-the-glass-town-mirror-map-myst",
+ "title": "The Glass Town Mirror Map Mystery",
+ "topic": "You enter a mirror world where your reflection acts on its own and begins swapping places with real players one by one.",
  "total_parts": 4,
- "done_parts": 4,
- "hud_label": "TIME SLICE",
- "hud_value": "DAY 1",
+ "done_parts": 1,
+ "hud_label": "MIRROR SYNC",
+ "hud_value": "99 PERCENT",
  "cast": [
   "hero",
-  "ghost",
-  "rogue",
-  "villain"
+  "redhead",
+  "mage",
+  "king"
  ],
  "arc": [
   {
-   "beat": "You pull a completely blank sword from the town square, and the sky instantly turns dark orange while a ghost player whispers a warning in chat.",
-   "choice_a": "Swing the blade",
-   "choice_b": "Drop the sword"
+   "beat": "You spawn in a crystal town where every wall is a giant mirror, but you notice your reflection blinks a full second after you do.",
+   "choice_a": "Sashay past glass",
+   "choice_b": "Run to the exit"
   },
   {
-   "beat": "When you swing the sword, the town clock spins wildly forward and the rogue appears, claiming your blade is eating the real world.",
-   "choice_a": "Trust the rogue",
-   "choice_b": "Fight the rogue"
+   "beat": "You find the redhead trapped inside a mirror, pounding on the glass while her reflection walks around free in the town.",
+   "choice_a": "Free her now",
+   "choice_b": "Warn the mage"
   },
   {
-   "beat": "You face the dark sorcerer villain in the glowing arena, but he tells you that you are not a real player and the whole town is just a saved replay.",
-   "choice_a": "Break the sword",
-   "choice_b": "Keep swinging"
+   "beat": "The mage casts a spell on your eyes, and you see that half the people in town are already reflections wearing fake player tags.",
+   "choice_a": "Fight the fake king",
+   "choice_b": "Hide in the cave"
   },
   {
-   "beat": "You shatter the blade, revealing that you were the ghost all along and the next server update is about to delete the entire map.",
+   "beat": "You smash the master mirror in the throne room, realizing you were the reflection all along and the real world was watching you.",
    "choice_a": "THE END",
    "choice_b": "THE END"
   }
@@ -37,69 +37,46 @@
  "theme": {
   "glow": "cyan",
   "grade": "neon",
-  "motif": "clock gears"
+  "motif": "glass shards"
  },
  "state": {
   "hero": {
    "prop": "none",
-   "glow": "gold",
-   "status": "normal"
+   "glow": "cyan",
+   "status": "cursed",
+   "note": "Trapped in mirror with cursed glass hands"
   },
-  "ghost": {
-   "prop": "none",
-   "glow": "gold",
-   "status": "normal"
+  "redhead": {
+   "prop": "sword",
+   "glow": "red",
+   "status": "normal",
+   "note": "Holding red sword near cracked pool"
   },
-  "rogue": {
-   "prop": "none",
-   "glow": "gold",
-   "status": "normal"
-  },
-  "villain": {
+  "mage": {
    "prop": "staff",
+   "glow": "purple",
+   "status": "normal",
+   "note": "Casting spell with purple staff"
+  },
+  "king": {
+   "prop": "sword",
    "glow": "gold",
-   "status": "powered"
+   "status": "normal",
+   "note": "Guarding the throne with golden sword"
   }
  },
  "parts": [
   {
    "n": 1,
-   "recap": "You pulled a blank sword from the stone, turning the sky orange and summoning a ghost and a villain.",
-   "choice_a": "Swing at the villian",
-   "choice_b": "Run into the portal",
+   "recap": "You spawned in the glass town, but your reflection stepped out of the mirror and trapped you inside.",
+   "choice_a": "Fight your reflection",
+   "choice_b": "Run into the dark",
    "hud_value": "",
-   "date": "2026-12-21",
-   "video_id": "Lx0w9PintBY"
-  },
-  {
-   "n": 2,
-   "recap": "You swung the sword, speeding up time, and the rogue betrayed you with green eyes.",
-   "choice_a": "Trust the rogue",
-   "choice_b": "Fight the rogue",
-   "hud_value": "",
-   "date": "2026-12-22",
-   "video_id": "RQ358td6CVY"
-  },
-  {
-   "n": 3,
-   "recap": "You learned the town is a saved replay and the villain tries to stop you from reaching the real game.",
-   "choice_a": "Break the replay",
-   "choice_b": "Delete the world",
-   "hud_value": "",
-   "date": "2026-12-23",
-   "video_id": "3O5XfTqOipg"
-  },
-  {
-   "n": 4,
-   "recap": "You shatter the blade, discover you are the ghost, and watch the server delete the entire map.",
-   "choice_a": "",
-   "choice_b": "",
-   "hud_value": "",
-   "date": "2026-12-24",
-   "video_id": "WLCtNm81XkA"
+   "date": "2026-12-25",
+   "video_id": "H1XvmzzUtLI"
   }
  ],
- "seed": "genre:magic-swords",
- "genre": "magic-swords",
+ "seed": "genre:mirror-map",
+ "genre": "mirror-map",
  "style": "roblox"
 }
