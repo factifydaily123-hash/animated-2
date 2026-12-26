@@ -443,5 +443,18 @@
   "video_id": "H1XvmzzUtLI",
   "slot": 0,
   "publish_at": "2026-12-26T00:40:49Z"
+ },
+ {
+  "topic": "You enter a mirror world where your reflection acts on its own and begins swapping places with real players one by one. - part 2",
+  "title": "Your Best Friend Is Trapped Inside The Mirror (Part 2/4)",
+  "seed": "genre:mirror-map",
+  "series": "2026-12-25-the-glass-town-mirror-map-myst",
+  "part": 2,
+  "genre": "mirror-map",
+  "hud": "MIRROR SYNC",
+  "date": "2026-12-26",
+  "video_id": "PptYGfeTgoA",
+  "slot": 16,
+  "publish_at": "2026-12-26T16:24:56Z"
  }
 ]

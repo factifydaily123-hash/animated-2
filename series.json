@@ -3,7 +3,7 @@
  "title": "The Glass Town Mirror Map Mystery",
  "topic": "You enter a mirror world where your reflection acts on its own and begins swapping places with real players one by one.",
  "total_parts": 4,
- "done_parts": 1,
+ "done_parts": 2,
  "hud_label": "MIRROR SYNC",
  "hud_value": "99 PERCENT",
  "cast": [
@@ -42,14 +42,14 @@
  "state": {
   "hero": {
    "prop": "none",
-   "glow": "cyan",
+   "glow": "gold",
    "status": "cursed",
    "note": "Trapped in mirror with cursed glass hands"
   },
   "redhead": {
-   "prop": "sword",
-   "glow": "red",
-   "status": "normal",
+   "prop": "none",
+   "glow": "gold",
+   "status": "cursed",
    "note": "Holding red sword near cracked pool"
   },
   "mage": {
@@ -61,7 +61,7 @@
   "king": {
    "prop": "sword",
    "glow": "gold",
-   "status": "normal",
+   "status": "cursed",
    "note": "Guarding the throne with golden sword"
   }
  },
@@ -74,6 +74,15 @@
    "hud_value": "",
    "date": "2026-12-25",
    "video_id": "H1XvmzzUtLI"
+  },
+  {
+   "n": 2,
+   "recap": "You found the real redhead trapped inside a mirror, and the king revealed himself as a fake copy.",
+   "choice_a": "Free her now",
+   "choice_b": "Warn the mage",
+   "hud_value": "",
+   "date": "2026-12-26",
+   "video_id": "PptYGfeTgoA"
   }
  ],
  "seed": "genre:mirror-map",
