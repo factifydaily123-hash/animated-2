@@ -469,5 +469,18 @@
   "video_id": "ZiPgs5QVzxI",
   "slot": 18,
   "publish_at": "2026-12-27T18:55:53Z"
+ },
+ {
+  "topic": "You enter a mirror world where your reflection acts on its own and begins swapping places with real players one by one. - part 4",
+  "title": "You Break The Final Glass Mirror (Part 4/4)",
+  "seed": "genre:mirror-map",
+  "series": "2026-12-25-the-glass-town-mirror-map-myst",
+  "part": 4,
+  "genre": "mirror-map",
+  "hud": "MIRROR SYNC",
+  "date": "2026-12-29",
+  "video_id": "CY-6NlQtw9I",
+  "slot": 0,
+  "publish_at": "2026-12-30T00:16:21Z"
  }
 ]

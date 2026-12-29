@@ -3,7 +3,7 @@
  "title": "The Glass Town Mirror Map Mystery",
  "topic": "You enter a mirror world where your reflection acts on its own and begins swapping places with real players one by one.",
  "total_parts": 4,
- "done_parts": 3,
+ "done_parts": 4,
  "hud_label": "MIRROR SYNC",
  "hud_value": "99 PERCENT",
  "cast": [
@@ -42,26 +42,26 @@
  "state": {
   "hero": {
    "prop": "none",
-   "glow": "cyan",
-   "status": "cursed",
+   "glow": "gold",
+   "status": "normal",
    "note": "Trapped in mirror with glowing glass hands"
   },
   "redhead": {
-   "prop": "none",
-   "glow": "cyan",
-   "status": "cursed",
+   "prop": "sword",
+   "glow": "gold",
+   "status": "normal",
    "note": "Holding red sword near cracked pool"
   },
   "mage": {
    "prop": "staff",
-   "glow": "purple",
-   "status": "cursed",
+   "glow": "gold",
+   "status": "normal",
    "note": "Turned into glass by the magic spell"
   },
   "king": {
    "prop": "sword",
    "glow": "gold",
-   "status": "cursed",
+   "status": "normal",
    "note": "Guarding the throne with golden sword"
   }
  },
@@ -92,6 +92,15 @@
    "hud_value": "",
    "date": "2026-12-27",
    "video_id": "ZiPgs5QVzxI"
+  },
+  {
+   "n": 4,
+   "recap": "You broke the master mirror, discovered you were the reflection, and escaped the game world.",
+   "choice_a": "",
+   "choice_b": "",
+   "hud_value": "",
+   "date": "2026-12-29",
+   "video_id": "CY-6NlQtw9I"
   }
  ],
  "seed": "genre:mirror-map",
