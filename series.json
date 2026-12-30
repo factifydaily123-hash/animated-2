@@ -1,35 +1,36 @@
 {
- "id": "2026-12-25-the-glass-town-mirror-map-myst",
- "title": "The Glass Town Mirror Map Mystery",
- "topic": "You enter a mirror world where your reflection acts on its own and begins swapping places with real players one by one.",
+ "id": "2026-12-30-the-server-counter-only-goes-d",
+ "title": "The Server Counter Only Goes Down",
+ "topic": "Players vanish one by one from the busy town square, but the server list always shows fifty online and nobody else remembers who is missing.",
  "total_parts": 4,
- "done_parts": 4,
- "hud_label": "MIRROR SYNC",
- "hud_value": "99 PERCENT",
+ "done_parts": 1,
+ "hud_label": "SERVER COUNT",
+ "hud_value": "50 ONLINE",
  "cast": [
   "hero",
   "redhead",
-  "mage",
-  "king"
+  "rogue",
+  "guard",
+  "mage"
  ],
  "arc": [
   {
-   "beat": "You spawn in a crystal town where every wall is a giant mirror, but you notice your reflection blinks a full second after you do.",
-   "choice_a": "Sashay past glass",
-   "choice_b": "Run to the exit"
+   "beat": "You log into the spawn town and notice the guard is gone, but the server counter still says fifty players are online.",
+   "choice_a": "Ask the mage",
+   "choice_b": "Check the alley"
   },
   {
-   "beat": "You find the redhead trapped inside a mirror, pounding on the glass while her reflection walks around free in the town.",
-   "choice_a": "Free her now",
-   "choice_b": "Warn the mage"
+   "beat": "You find the guard's helmet on the ground, and the redhead claims she has never even seen a guard in this game.",
+   "choice_a": "Trust the redhead",
+   "choice_b": "Run to the portal"
   },
   {
-   "beat": "The mage casts a spell on your eyes, and you see that half the people in town are already reflections wearing fake player tags.",
-   "choice_a": "Fight the fake king",
-   "choice_b": "Hide in the cave"
+   "beat": "The rogue whispers that the server counter is actually counting down your own remaining memories instead of live players.",
+   "choice_a": "Fight the rogue",
+   "choice_b": "Look at the sky"
   },
   {
-   "beat": "You smash the master mirror in the throne room, realizing you were the reflection all along and the real world was watching you.",
+   "beat": "You realize the entire town is a recording of past players, and you are the very last real person trapped inside the simulation loop.",
    "choice_a": "THE END",
    "choice_b": "THE END"
   }
@@ -37,73 +38,52 @@
  "theme": {
   "glow": "cyan",
   "grade": "neon",
-  "motif": "glass shards"
+  "motif": "digital fade"
  },
  "state": {
   "hero": {
    "prop": "none",
-   "glow": "gold",
-   "status": "normal",
-   "note": "Trapped in mirror with glowing glass hands"
+   "glow": "cyan",
+   "status": "cursed",
+   "note": "Hands are turning into digital pixels"
+  },
+  "guard": {
+   "prop": "none",
+   "glow": "green",
+   "status": "hurt",
+   "note": "Helmet is left on the empty floor"
   },
   "redhead": {
    "prop": "sword",
-   "glow": "gold",
+   "glow": "cyan",
    "status": "normal",
-   "note": "Holding red sword near cracked pool"
+   "note": "Holding the cyan glowing sword"
+  },
+  "rogue": {
+   "prop": "none",
+   "glow": "purple",
+   "status": "normal",
+   "note": "Standing in the castle shadow"
   },
   "mage": {
    "prop": "staff",
-   "glow": "gold",
+   "glow": "blue",
    "status": "normal",
-   "note": "Turned into glass by the magic spell"
-  },
-  "king": {
-   "prop": "sword",
-   "glow": "gold",
-   "status": "normal",
-   "note": "Guarding the throne with golden sword"
+   "note": "Watching from the safe tower window"
   }
  },
  "parts": [
   {
    "n": 1,
-   "recap": "You spawned in the glass town, but your reflection stepped out of the mirror and trapped you inside.",
-   "choice_a": "Fight your reflection",
-   "choice_b": "Run into the dark",
+   "recap": "You found an empty guard helmet in the town square while the server list kept saying fifty players were still online.",
+   "choice_a": "Follow the rogue",
+   "choice_b": "Run to the portal",
    "hud_value": "",
-   "date": "2026-12-25",
-   "video_id": "H1XvmzzUtLI"
-  },
-  {
-   "n": 2,
-   "recap": "You found the real redhead trapped inside a mirror, and the king revealed himself as a fake copy.",
-   "choice_a": "Free her now",
-   "choice_b": "Warn the mage",
-   "hud_value": "",
-   "date": "2026-12-26",
-   "video_id": "PptYGfeTgoA"
-  },
-  {
-   "n": 3,
-   "recap": "You used the mage spell to see fake reflections in town.",
-   "choice_a": "Break the glass wall",
-   "choice_b": "Fight the king",
-   "hud_value": "",
-   "date": "2026-12-27",
-   "video_id": "ZiPgs5QVzxI"
-  },
-  {
-   "n": 4,
-   "recap": "You broke the master mirror, discovered you were the reflection, and escaped the game world.",
-   "choice_a": "",
-   "choice_b": "",
-   "hud_value": "",
-   "date": "2026-12-29",
-   "video_id": "CY-6NlQtw9I"
+   "date": "2026-12-30",
+   "video_id": "Zb45QCBqSoo"
   }
  ],
- "seed": "genre:mirror-map",
- "genre": "mirror-map",
+ "seed": "genre:missing-players",
+ "genre": "missing-players",
  "style": "roblox"
 }

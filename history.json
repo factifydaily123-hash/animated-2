@@ -482,5 +482,18 @@
   "video_id": "CY-6NlQtw9I",
   "slot": 0,
   "publish_at": "2026-12-30T00:16:21Z"
+ },
+ {
+  "topic": "Players vanish one by one from the busy town square, but the server list always shows fifty online and nobody else remembers who is missing. - part 1",
+  "title": "The Server Counter Only Goes Down (Part 1/4)",
+  "seed": "genre:missing-players",
+  "series": "2026-12-30-the-server-counter-only-goes-d",
+  "part": 1,
+  "genre": "missing-players",
+  "hud": "SERVER COUNT",
+  "date": "2026-12-30",
+  "video_id": "Zb45QCBqSoo",
+  "slot": 20,
+  "publish_at": "2026-12-30T20:38:59Z"
  }
 ]
