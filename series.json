@@ -3,7 +3,7 @@
  "title": "The Server Counter Only Goes Down",
  "topic": "Players vanish one by one from the busy town square, but the server list always shows fifty online and nobody else remembers who is missing.",
  "total_parts": 4,
- "done_parts": 1,
+ "done_parts": 2,
  "hud_label": "SERVER COUNT",
  "hud_value": "50 ONLINE",
  "cast": [
@@ -45,31 +45,31 @@
    "prop": "none",
    "glow": "cyan",
    "status": "cursed",
-   "note": "Hands are turning into digital pixels"
+   "note": "Fading away into digital pixels"
   },
   "guard": {
    "prop": "none",
-   "glow": "green",
+   "glow": "cyan",
    "status": "hurt",
-   "note": "Helmet is left on the empty floor"
+   "note": "Helmet left on the empty floor"
   },
   "redhead": {
    "prop": "sword",
    "glow": "cyan",
    "status": "normal",
-   "note": "Holding the cyan glowing sword"
+   "note": "Holding the glowing sword"
   },
   "rogue": {
    "prop": "none",
-   "glow": "purple",
+   "glow": "cyan",
    "status": "normal",
-   "note": "Standing in the castle shadow"
+   "note": "Hiding in the shadows"
   },
   "mage": {
    "prop": "staff",
    "glow": "blue",
    "status": "normal",
-   "note": "Watching from the safe tower window"
+   "note": "Watching from the tower window"
   }
  },
  "parts": [
@@ -81,6 +81,15 @@
    "hud_value": "",
    "date": "2026-12-30",
    "video_id": "Zb45QCBqSoo"
+  },
+  {
+   "n": 2,
+   "recap": "You found the guard helmet, but the redhead claimed she never saw a guard in the game while the player count dropped again.",
+   "choice_a": "Trust the redhead",
+   "choice_b": "Run to the portal",
+   "hud_value": "",
+   "date": "2026-12-31",
+   "video_id": "_p28NUIj1G4"
   }
  ],
  "seed": "genre:missing-players",
