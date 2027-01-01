@@ -508,5 +508,18 @@
   "video_id": "_p28NUIj1G4",
   "slot": 18,
   "publish_at": "2026-12-31T18:18:52Z"
+ },
+ {
+  "topic": "Players vanish one by one from the busy town square, but the server list always shows fifty online and nobody else remembers who is missing. - part 3",
+  "title": "The Server Counter Lies To You (Part 3/4)",
+  "seed": "genre:missing-players",
+  "series": "2026-12-30-the-server-counter-only-goes-d",
+  "part": 3,
+  "genre": "missing-players",
+  "hud": "SERVER COUNT",
+  "date": "2027-01-01",
+  "video_id": "b2ejA5ffFPQ",
+  "slot": 0,
+  "publish_at": "2027-01-02T00:28:31Z"
  }
 ]

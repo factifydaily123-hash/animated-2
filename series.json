@@ -3,7 +3,7 @@
  "title": "The Server Counter Only Goes Down",
  "topic": "Players vanish one by one from the busy town square, but the server list always shows fifty online and nobody else remembers who is missing.",
  "total_parts": 4,
- "done_parts": 2,
+ "done_parts": 3,
  "hud_label": "SERVER COUNT",
  "hud_value": "50 ONLINE",
  "cast": [
@@ -54,7 +54,7 @@
    "note": "Helmet left on the empty floor"
   },
   "redhead": {
-   "prop": "sword",
+   "prop": "none",
    "glow": "cyan",
    "status": "normal",
    "note": "Holding the glowing sword"
@@ -66,7 +66,7 @@
    "note": "Hiding in the shadows"
   },
   "mage": {
-   "prop": "staff",
+   "prop": "none",
    "glow": "blue",
    "status": "normal",
    "note": "Watching from the tower window"
@@ -90,6 +90,15 @@
    "hud_value": "",
    "date": "2026-12-31",
    "video_id": "_p28NUIj1G4"
+  },
+  {
+   "n": 3,
+   "recap": "The rogue reveals that the server counter tracks your own fading memories instead of live players, just before the mage attacks.",
+   "choice_a": "Fight the rogue",
+   "choice_b": "Look at the sky",
+   "hud_value": "",
+   "date": "2027-01-01",
+   "video_id": "b2ejA5ffFPQ"
   }
  ],
  "seed": "genre:missing-players",
