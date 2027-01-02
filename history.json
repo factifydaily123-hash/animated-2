@@ -521,5 +521,18 @@
   "video_id": "b2ejA5ffFPQ",
   "slot": 0,
   "publish_at": "2027-01-02T00:28:31Z"
+ },
+ {
+  "topic": "Players vanish one by one from the busy town square, but the server list always shows fifty online and nobody else remembers who is missing. - part 4",
+  "title": "The Last Real Player Left in the Server (Part 4/4)",
+  "seed": "genre:missing-players",
+  "series": "2026-12-30-the-server-counter-only-goes-d",
+  "part": 4,
+  "genre": "missing-players",
+  "hud": "SERVER COUNT",
+  "date": "2027-01-02",
+  "video_id": "3-pryvjW_qE",
+  "slot": 18,
+  "publish_at": "2027-01-02T18:14:05Z"
  }
 ]

@@ -3,7 +3,7 @@
  "title": "The Server Counter Only Goes Down",
  "topic": "Players vanish one by one from the busy town square, but the server list always shows fifty online and nobody else remembers who is missing.",
  "total_parts": 4,
- "done_parts": 3,
+ "done_parts": 4,
  "hud_label": "SERVER COUNT",
  "hud_value": "50 ONLINE",
  "cast": [
@@ -45,31 +45,31 @@
    "prop": "none",
    "glow": "cyan",
    "status": "cursed",
-   "note": "Fading away into digital pixels"
+   "note": "Trapped forever inside the digital loop"
   },
   "guard": {
    "prop": "none",
-   "glow": "cyan",
+   "glow": "green",
    "status": "hurt",
    "note": "Helmet left on the empty floor"
   },
   "redhead": {
    "prop": "none",
-   "glow": "cyan",
+   "glow": "red",
    "status": "normal",
-   "note": "Holding the glowing sword"
+   "note": "Reset to basic NPC code"
   },
   "rogue": {
    "prop": "none",
-   "glow": "cyan",
+   "glow": "purple",
    "status": "normal",
-   "note": "Hiding in the shadows"
+   "note": "Waiting in the shadows again"
   },
   "mage": {
    "prop": "none",
    "glow": "blue",
    "status": "normal",
-   "note": "Watching from the tower window"
+   "note": "Deleted from the server memory"
   }
  },
  "parts": [
@@ -99,6 +99,15 @@
    "hud_value": "",
    "date": "2027-01-01",
    "video_id": "b2ejA5ffFPQ"
+  },
+  {
+   "n": 4,
+   "recap": "You discovered the entire town is a recording and you are trapped in the simulation loop.",
+   "choice_a": "",
+   "choice_b": "",
+   "hud_value": "",
+   "date": "2027-01-02",
+   "video_id": "3-pryvjW_qE"
   }
  ],
  "seed": "genre:missing-players",
